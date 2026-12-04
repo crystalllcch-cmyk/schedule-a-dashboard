@@ -1,0 +1,12 @@
+{
+  "cases_checked": 31,
+  "fields_per_case": [
+    "title",
+    "caseNo",
+    "court",
+    "date",
+    "outcomeLabel"
+  ],
+  "issues": [],
+  "complete": true
+}
