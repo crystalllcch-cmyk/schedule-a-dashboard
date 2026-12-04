@@ -1,0 +1,72 @@
+const {chromium}=require('playwright'),fs=require('fs'),assert=require('assert'),cp=require('child_process');
+(async()=>{fs.mkdirSync('advanced/qa-results',{recursive:true});const out='advanced/qa-results',b=await chromium.launch(),p=await b.newPage({viewport:{width:1440,height:1000}}),checks=[],errors=[];
+p.on('pageerror',e=>errors.push(e.message));const ok=(name,v)=>{checks.push({name,passed:!!v});assert(v,name)};const snap=async name=>{await p.waitForTimeout(400);await p.screenshot({path:out+'/'+name+'.png',fullPage:true})};
+try{
+await p.goto('http://127.0.0.1:8787/advanced/',{waitUntil:'networkidle'});await p.waitForFunction(()=>window.V16Review?.ready,{timeout:20000});
+ok('A17 six navigation stations',await p.locator('#nav [data-view]').allTextContents().then(t=>t.join('|')==='结论与口径|发生了什么|谁在发起、在哪里|法院怎么审|我们怎么做|个案证据库'));
+ok('six view containers',await p.locator('section.view').count()===6);
+ok('original dark palette',await p.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()==='#183149'));
+ok('four unchanged KPI values',await p.locator('.kpi strong').allTextContents().then(t=>t.join(',')==='2,969,+30.6%,628,79.0%'));
+ok('A11 case unit label',await p.locator('#v16-case-unit').textContent().then(t=>t.includes('案号')&&t.includes('非被告店铺数')));
+ok('C-tier status annotations only',await p.locator('#v16-unavailable').textContent().then(t=>t.includes('暂不计算')&&t.includes('不展示')&&t.includes('无法计算')));
+ok('A17 details closed by default',await p.locator('#v16-overview-details').getAttribute('open')===null);
+await p.locator('#v16-overview-details summary').click();ok('A9 full and aligned 2025 explanation',await p.locator('#v16-history-note').textContent().then(t=>t.includes('2,547')&&t.includes('2,273')&&t.includes('274')));
+ok('2025 annual bar unchanged',await p.evaluate(()=>charts.history.getOption().series[0].data[3]===2547));
+ok('quarter narrative uses year-over-year values',await p.locator('#quarters').locator('..').textContent().then(t=>t.includes('729')&&t.includes('583')));
+await p.locator('#v16-overview-details summary').click();await snap('overview');
+await p.locator('#nav [data-view="activity"]').click();
+ok('A3 four existing classification values',await p.evaluate(()=>charts.nos.getOption().series[0].data.join(',')==='628,176,94,2071'));
+ok('A3 unchanged four-class data',await p.evaluate(()=>JSON.stringify(UNIFIED.classifications_2026))===JSON.stringify({'专利相关':94,'其他案件':2071,'版权相关':628,'商标相关':176}));
+ok('A3 four-class table and denominator',await p.locator('#v16-rights-table').textContent().then(t=>t.includes('2,071')&&t.includes('未能确认权利类型，不代表商标'))&&await p.locator('#v16-rights-denom').textContent().then(t=>t.includes('2,969')));
+ok('A13 existing firm counts',await p.evaluate(()=>{const m=Object.fromEntries(window.V16Review.firms.map(x=>[x.name,x.value]));return m.GBC===1054&&m.Keith===525&&m.TME===172&&m['未标注']===142&&m.HSP===141}));
+ok('A13 ten firms and no dropped unlabeled rows',await p.evaluate(()=>window.V16Review.firms.length===10&&charts.v16Firms.getOption().yAxis[0].data.includes('未标注')));
+ok('A13 isolation note',await p.locator('#v16-firm-scope').textContent().then(t=>t.includes('8,248')&&t.includes('UNIFIED')&&t.includes('不可直接相减')));
+ok('B2 local scope marked',await p.locator('#v16-fixed-scope').textContent().then(t=>t.includes('不随州筛选变化')));
+await p.locator('#publicState').selectOption('PA');ok('existing state filter still works',await p.locator('#publicStateTable').textContent().then(t=>t.includes('260')));
+ok('fixed metrics unaffected by local state filter',await p.locator('#total').textContent().then(t=>t==='2,969'));
+await p.locator('#publicState').selectOption('all');await snap('activity');
+await p.locator('#nav [data-view="brands"]').click();
+ok('A1 card denominators on all five brands',await p.locator('#brandCards .v16-metric').allTextContents().then(ts=>ts.length===5&&ts.every(t=>t.includes('12个月')&&t.includes('8个月，1–8月'))));
+ok('A1 comparison denominator note',await p.locator('#v16-brand-months').textContent().then(t=>t.includes('非同期口径')));
+ok('A2 brand sample isolated',await p.locator('#v16-brand-scope').textContent().then(t=>t.includes('203')&&t.includes('2,969')&&t.includes('不可互推')));
+ok('A8 brand date',await p.locator('#v16-brand-date').textContent().then(t=>t.includes('2026-08-31')));
+ok('A17 geography inside actor view',await p.locator('#view-brands #view-geography').count()===1&&await p.locator('#view-geography').getAttribute('class').then(t=>!t.split(/\s/).includes('view')));
+ok('A12 all map node names and values',await p.locator('.map-node .v16-map-name').count()===22&&await p.locator('.map-node .v16-map-count').count()===22);
+await p.evaluate(()=>showGeoTooltip('7-52',{clientX:20,clientY:20}));
+ok('A6 correct two-period tooltip',await p.locator('#geoTooltip small').textContent().then(t=>t==='两年同期合计 4,388 件'));
+ok('A4 both chart sample notes',await p.locator('#v16-geo-small-n').textContent().then(t=>t.includes('n < 100')&&t.includes('n < 30'))&&await p.locator('#v16-heat-small-n').textContent().then(t=>t.includes('n < 30')));
+await p.locator('#mapPeriod').selectOption('2025');ok('map period switch works',await p.locator('#mapSelectedCount').textContent().then(t=>t==='2,273'));
+await p.locator('#mapClear').click();ok('map reset current',await p.locator('#mapSelectedCount').textContent().then(t=>t==='2,969'));
+await snap('actors');
+await p.locator('#nav [data-view="courts"]').click();ok('seven topics retained',await p.locator('#themeButtons button').count()===7);await p.locator('[data-depth="service"]').click();ok('court topic functional',await p.locator('#themeDetail').textContent().then(t=>t.includes('送达')));await snap('courts');
+await p.locator('#nav [data-view="actions"]').click();ok('A17 four sourced action stages',await p.locator('#v16-action-stages [data-source]').count()===4&&await p.locator('#v16-action-stages article').evaluateAll(es=>es.every(e=>e.querySelector('[data-v16-case]')&&e.dataset.source)));
+ok('A17 four unchanged checklist actions',await p.locator('#view-actions .checklist-grid p').count()===4);
+ok('A17 representative cases moved without deleting',await p.locator('#view-actions #caseCards').count()===1);
+ok('A17 action quotations from existing text',await p.evaluate(()=>{const base=JSON.stringify(DEPTH)+document.querySelector('.checklist-grid').textContent;return window.V16Review.stages.every(s=>base.includes(s.quote)&&base.includes(s.extra))}));
+await p.locator('#v16-stage-default [data-v16-case="kangol"]').click();ok('action source opens existing dossier',await p.locator('#dtitle').textContent().then(t=>t.includes('Kangol')));await p.keyboard.press('Escape');await snap('actions');
+await p.locator('#nav [data-view="casefiles"]').click();
+ok('31 original dossier bubbles',await p.locator('.case-bubble-node').count()===31);
+ok('A12 all bubble result labels visible',await p.locator('[data-v16-result]').count()===31);
+ok('A2 and A10 archive notes',await p.locator('#v16-archive-scope').textContent().then(t=>t.includes('31')&&t.includes('1.0%'))&&await p.locator('#v16-archive-bias').textContent().then(t=>t.includes('结果可查性')&&t.includes('不代表案件结果分布')));
+ok('A14 original date preserved and parsed',await p.evaluate(()=>{const c=CASES.cases.find(c=>c.id==='tang'),m=window.V16Review.metadata.tang;return c.date==='2025-12-05 — 2026-03-11'&&m.dateStart==='2025-12-05'&&m.dateEnd==='2026-03-11'&&m.dateType==='range'&&m.dateCheck.includes('需核对')}));
+ok('A15 prescribed derived evidence grades',await p.evaluate(()=>{const m=window.V16Review.metadata;return Object.keys(m).length===31&&Object.values(m).every(x=>[1,2,3,4].includes(x.evidenceLevel)&&['official','court-copy','third-party','unknown'].includes(x.sourceClass))}));
+await p.locator('[data-case-mode="list"]').click();ok('list view retained',await p.locator('#caseGrid .case-card').count()===31);await p.locator('#caseGrid [data-case-id="tang"]').click();ok('date warning in full dossier',await p.locator('#v16-date-meta').textContent().then(t=>t.includes('需核对')&&t.includes('2025-12-01')));await p.keyboard.press('Escape');await snap('cases');
+for(const view of ['overview','activity','brands','courts','actions','casefiles']){
+ await p.locator('#nav [data-view="'+view+'"]').click();ok('A16 simple hash '+view,await p.url().endsWith('#view='+view));
+ const q=await b.newPage();await q.goto('http://127.0.0.1:8787/advanced/#view='+view,{waitUntil:'networkidle'});await q.waitForFunction(()=>window.V16Review?.ready);ok('A16 roundtrip '+view,await q.locator('#view-'+view).getAttribute('class').then(t=>t.includes('active')));await q.close();
+}
+ok('no retired literal in source',!fs.readFileSync('advanced/index.html','utf8').match(/FJC|环比|2,247|const kpis=/));
+ok('no retired terms in current report DOM',await p.locator('.shell').textContent().then(t=>!t.match(/FJC|环比|2,247/)));
+const fields=await p.locator('#v16-print-cases [data-print-case]').evaluateAll(es=>es.map(e=>({id:e.dataset.printCase,fields:e.querySelectorAll('[data-print-field]').length})));
+ok('A7 31 print dossier key-field sets',fields.length===31&&fields.every(x=>x.fields===4));
+ok('no horizontal overflow',await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ok('no runtime errors',errors.length===0);
+// Literal dump-dom, in addition to screenshots and programmatic DOM checks.
+const dump=cp.spawnSync(chromium.executablePath(),['--headless','--no-sandbox','--disable-gpu','--dump-dom','--virtual-time-budget=12000','http://127.0.0.1:8787/advanced/'],{encoding:'utf8',maxBuffer:50*1024*1024,timeout:60000});
+fs.writeFileSync(out+'/dump-dom.html',dump.stdout||'');ok('dump-dom process completed',dump.status===0);
+for(const id of ['v16-brand-scope','v16-rights-table','v16-lawfirms','view-actions','v16-print-report'])ok('dump-dom includes '+id,(dump.stdout||'').includes('id="'+id+'"'));
+// Object-level preservation is also checked from raw HTML using Python.
+const integrity=cp.spawnSync('python3',['-c',"import json,subprocess; s=open('advanced/index.html').read(); b=subprocess.check_output(['git','show','a72b8ad:advanced/index.html'],text=True);\\nfor n in ['originalData','UNIFIED','DEPTH']:\\n m='const '+n+'=';a=json.JSONDecoder().raw_decode(s[s.index(m)+len(m):])[0];o=json.JSONDecoder().raw_decode(b[b.index(m)+len(m):])[0];assert a==o,n\\nprint('preserved')".replace(/\\n/g,'\n')],{encoding:'utf8'});ok('all original raw objects preserved',integrity.status===0);
+}catch(e){errors.push(e.stack);await p.screenshot({path:out+'/failure.png',fullPage:true})}
+fs.writeFileSync(out+'/results.json',JSON.stringify({checks,errors},null,2));console.log(JSON.stringify({checks,errors},null,2));await b.close();if(errors.length)process.exit(1);
+})();
