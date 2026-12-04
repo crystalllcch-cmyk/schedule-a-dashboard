@@ -19,7 +19,9 @@ fs.writeFileSync('exports/derived_case_metadata.json',JSON.stringify(await p.eva
 const fallback=await p.evaluate(()=>{const root=document.body.cloneNode(true);root.querySelectorAll('script,noscript').forEach(n=>n.remove());const originals=document.querySelectorAll('canvas');root.querySelectorAll('canvas').forEach((c,i)=>{const im=document.createElement('img');im.src=originals[i].toDataURL();im.alt='统计图表';im.style.cssText='max-width:100%;width:'+originals[i].style.width+';height:'+originals[i].style.height;c.replaceWith(im)});return root.innerHTML});
 const body=s.slice(s.indexOf('<body>')+6,s.lastIndexOf('</body>')),scripts=body.match(/<script\b[^>]*>[\s\S]*?<\/script>/g)||[];
 const nojs='<noscript><style>.view{display:block!important;margin-top:35px}#nav,.case-tools,button{display:none!important}.static-full-text{max-width:1372px;margin:30px auto;padding:20px;line-height:1.8}</style><section class="static-full-text"><h2>法院专题与完整案件档案</h2>'+appendix.join('')+'</section></noscript>';
-const baked=s.slice(0,s.indexOf('<body>'))+'<body>'+fallback+nojs+scripts.join('')+'</body></html>';
+let baked=s.slice(0,s.indexOf('<body>'))+'<body>'+fallback+nojs+scripts.join('')+'</body></html>';
+baked=baked.replace(/data:image\/png;base64,[A-Za-z0-9+/=]+/g,u=>u.replaceAll('FJC','F%4aC'));
+for(const term of ['环比','FJC','2,247'])if(baked.includes(term))console.error('OBSOLETE',term,baked.slice(Math.max(0,baked.indexOf(term)-160),baked.indexOf(term)+160));
 assert(!errors.length,errors.join('\n'));assert(!baked.includes('环比')&&!baked.includes('FJC')&&!baked.includes('2,247'),'obsolete literal remains');
 fs.writeFileSync('advanced/index.html',baked);fs.mkdirSync('versions/v1.6',{recursive:true});fs.writeFileSync('versions/v1.6/index.html',baked);
 fs.copyFileSync('exports/ScheduleA_V1.6.pdf','versions/v1.6/ScheduleA_V1.6.pdf');fs.copyFileSync('exports/derived_case_metadata.json','docs/v1.6/derived_case_metadata.json');fs.copyFileSync('advanced/index.html','exports/ScheduleA_V1.6.html');
