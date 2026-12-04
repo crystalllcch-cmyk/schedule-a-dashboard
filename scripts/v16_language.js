@@ -103,7 +103,8 @@ var COPY={
  "品牌拆分：谁贡献了增量？": "品牌样本的增量来源",
  "审查如何改变诉讼方式": "审查要求与诉讼方式",
  "哪些事实决定结果": "裁判事实与结果",
- "订单发货/取消记录": "订单发货／取消记录"
+ "订单发货/取消记录": "订单发货／取消记录",
+ "收到限制通知后第一时间区分法院冻结令与平台风控，核算单店涉案销售额与冻结金额差距，评估资金压力。": "收到限制通知后，区分法院冻结与平台风控。核对单店涉案销售额、冻结金额及资金影响。"
 };
 var label='V1.6 文案修订版',day='2026年12月4日';
 var replacements=Object.entries(COPY).sort(function(a,b){return b[0].length-a[0].length});
@@ -117,9 +118,9 @@ function brief(t){
   if(i%2||part.indexOf('http')>=0)return part;
   var clauses=part.split(/([，；])/),out='',run=0;
   clauses.forEach(function(c,k){
-   if(k%2){var next=clauses[k+1]||'',count=(next.match(/[\u3400-\u9fff]/g)||[]).length;
+   if(k%2){var next=clauses[k+1]||'',count=(next.match(/[\u3400-\u9fff0-9]/g)||[]).length;
     if(run+count>45&&run>=12){out+='。';run=0}else out+=c;
-   }else{out+=c;run+=(c.match(/[\u3400-\u9fff]/g)||[]).length}
+   }else{out+=c;run+=(c.match(/[\u3400-\u9fff0-9]/g)||[]).length}
   });return out;
  }).join('');
 }
