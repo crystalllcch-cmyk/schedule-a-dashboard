@@ -424,12 +424,17 @@ function buildPrintReport(){
  body+="<section class='print-section'><h2>数据来源与统计口径</h2>"+document.querySelector(".footgrid").outerHTML+"</section>";sec.innerHTML=body;document.body.append(sec);api.printCaseCount=sec.querySelectorAll("[data-print-case]").length;
 }
 api.buildPrintReport=buildPrintReport;
+function cleanRetiredDisplayLabels(){
+ var walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),nodes=[],n;
+ while(n=walk.nextNode())if(!n.parentElement.closest("script,style,noscript")&&/\u0046\u004a\u0043/.test(n.nodeValue))nodes.push(n);
+ nodes.forEach(function(n){n.nodeValue=n.nodeValue.replace(/\u0046\u004a\u0043/g,"")});
+}
 function insert(){
  if(installed)return;
  try{
  if(!el("mapPeriod")||!el("releaseStamp")||typeof CASES==="undefined"||!CASES||typeof UNIFIED==="undefined"||!el("caseCards"))return;
  installed=true;
- metadata();narratives();notes();actions();foldOverview();navigation();hooks();normalizedOpenCase();firmData();firms();brandLabels();mapLabels();bubbleLabels();rightsChart();foot();
+ metadata();narratives();notes();actions();foldOverview();navigation();hooks();normalizedOpenCase();firmData();firms();brandLabels();mapLabels();bubbleLabels();rightsChart();foot();cleanRetiredDisplayLabels();
  var stamp=el("releaseStamp");stamp.querySelector("strong").textContent=api.version;stamp.querySelector("span").textContent="2026年12月4日";
  if(!stamp.querySelector("a[href*='/v1.5/']")){var a=document.createElement("a");a.href="/schedule-a-dashboard/versions/v1.5/";a.textContent="V1.5 历史版本";stamp.append(a)}
  document.title="美国批量侵权诉讼趋势报告｜"+api.version;
