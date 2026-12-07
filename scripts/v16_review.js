@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 var installed=false;
-var api=window.V16Review={version:"V1.6 A档修订版",metadata:{},checks:{},firms:[],stages:[]};
+var api=window.V16Review={version:window.V16ReportConfig.name,metadata:{},checks:{},firms:[],stages:[]};
 var smallN="n < 100 的分组仅作方向参考，不构成趋势判断；n < 30 的分组不单独解读。";
 var quarterText="2026年前三季度分别为729、822、835件，均高于去年同期；第四季度截至11月25日为583件，高于去年同期的462件。";
 var regionText="宾州西区今年前三季度分别为58件、51件和96件，各季度数量存在差异，仅作方向参考。纽约南区的季度分布不均，但样本量不足以确认是否为稳定模式。";
@@ -10,10 +10,10 @@ var brandMonths="两侧分母不同，为全年月均与年内月均的对比，
 var brandDate="本段数据截至 2026-08-31，比全页口径（11-25）早约 3 个月。";
 var archiveScope="本段为31件裁判档案样本，数量相当于同期收录总量的1.0%，仅作案例观察，不代表全量分布。";
 var archiveBias="档案按结果可查性筛选，取样偏向已有裁决案件，不代表案件结果分布。";
-var firmScope="本图由8,248条逐案明细现算，与上方来自UNIFIED的汇总口径分别统计，不可直接相减或互推。";
-var navSpec=[["overview","结论与口径"],["activity","发生了什么"],["brands","谁在发起、在哪里"],["courts","法院怎么审"],["actions","我们怎么做"],["casefiles","个案证据库"]];
+var firmScope="本图按8,248条公开收录明细统计。与上方汇总数据分别统计，不可直接相减或互推。";
+var navSpec=window.V16ReportConfig.navigation;
 function el(id){return document.getElementById(id)}
-function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function esc(t){return window.V16Language.text(String(t==null?"":t)).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function num(n){return Number(n).toLocaleString("en-US")}
 function note(id,host,text,where){if(!host||el(id))return el(id);var p=document.createElement("p");p.id=id;p.className="v16-note";p.textContent=text;host.insertAdjacentElement(where||"afterend",p);return p}
 function dateMeta(c){
@@ -53,7 +53,7 @@ function notes(){
  note("v16-archive-scope",el("view-casefiles").querySelector(".section-title"),archiveScope).classList.add("v16-archive-note");
  note("v16-archive-bias",el("v16-archive-scope"),archiveBias).classList.add("v16-archive-note");
  note("v16-case-unit",el("view-overview").querySelector(".kpis"),"计量单位为案件（案号），非被告店铺数；两者变动方向未必一致。");
- note("v16-history-note",el("history").closest(".card").querySelector(".head"),"2025年柱为全年2,547；KPI与季度图使用同期口径2,273，两者相差274件。");
+ note("v16-history-note",el("history").closest(".card").querySelector(".head"),"2025年柱为全年2,547；KPI 与季度图使用同期口径2,273，两者相差274件。");
  note("v16-geo-small-n",el("geoQuarterBars"),smallN);
  note("v16-heat-small-n",el("heat"),smallN);
  note("v16-fixed-scope",el("nos").closest(".grid").previousElementSibling,"本组权利类型与地域增量图不随州筛选变化。");
@@ -63,12 +63,12 @@ function notes(){
  tbl.innerHTML="<thead><tr><th>分类</th><th>件数</th><th>占比</th><th>说明</th></tr></thead><tbody>"+rightsRows().map(function(r){return "<tr><td>"+r.name+"</td><td>"+num(r.value)+"</td><td>"+r.pct+"%</td><td>"+(r.name==="其他案件"?"未能确认权利类型，不代表商标":"")+"</td></tr>"}).join("")+"<tr><td>合计</td><td>2,969</td><td>100%</td><td></td></tr></tbody>";card.append(tbl);
  note("v16-rights-denom",tbl,"占比分母统一为2026年同期收录2,969件；分项百分比四舍五入后合计可能有尾差。");
  }
- note("v16-unavailable",el("v16-case-unit"),"TRO／PI获准率：暂不计算；和解金额及平均和解额：不展示；实时覆盖率：无法计算。");
+ note("v16-unavailable",el("v16-case-unit"),"TRO／PI 获准率：暂不计算；和解金额及平均和解额：不展示；实时覆盖率：无法计算。");
 }
 function narratives(){
- SPECIFIED_COPY.quarters.lead="同口径季度同比均高于去年";SPECIFIED_COPY.quarters.points=[quarterText];
- SPECIFIED_COPY.geoLine.lead="同口径季度同比均高于去年";SPECIFIED_COPY.geoLine.points=[quarterText];
- SPECIFIED_COPY.heat.lead="地区季度分布存在差异，小样本仅作方向参考";SPECIFIED_COPY.heat.points=[regionText];
+ SPECIFIED_COPY.quarters.lead="【图表事实】同口径季度同比均高于去年";SPECIFIED_COPY.quarters.points=[quarterText];
+ SPECIFIED_COPY.geoLine.lead="【图表事实】同口径季度同比均高于去年";SPECIFIED_COPY.geoLine.points=[quarterText];
+ SPECIFIED_COPY.heat.lead="【图表事实】地区季度分布存在差异，小样本仅作方向参考";SPECIFIED_COPY.heat.points=[regionText];
  putSpecified(el("quarters").closest(".card").querySelector(".narrative"),SPECIFIED_COPY.quarters);
  putSpecified(el("view-geography").querySelector(".card.panel.section:last-child"),SPECIFIED_COPY.heat);
  var chosen=GEO.districts.find(function(d){return d.code===filters.district}),sub=el("geoQuarterTitle").parentElement.querySelector(".sub");
@@ -117,15 +117,15 @@ function sourceButtons(ids){return ids.map(function(id){var c=CASES.cases.find(f
 function actions(){
  if(el("view-actions"))return;
  var sec=document.createElement("section");sec.id="view-actions";sec.className="view";
- sec.innerHTML="<div class='section-title'><div><h2>我们怎么做</h2><p>按程序阶段查看既有清单与裁判中的应对依据。</p></div></div><div id='v16-action-stages' class='v16-stage-grid'></div>";
+ sec.innerHTML="<div class='section-title'><div><h2>被告应对</h2><p>按程序阶段列示被告应对要点及裁判依据。</p></div></div><div id='v16-action-stages' class='v16-stage-grid'></div>";
  el("view-courts").after(sec);
  var checklist=document.querySelector(".emergency-checklist");if(checklist){sec.append(checklist);checklist.id="v16-existing-checklist"}
  var texts=document.querySelectorAll(".checklist-grid p");var daily=texts[0]?texts[0].textContent:"待补充",freeze=texts[1]?texts[1].textContent:"待补充";
  api.stages=[
-  {id:"pre",title:"立案前 · 名单与证据",quote:daily,source:"现有卖家风险防范与应急自查清单／日常合规留证",cases:["advance-magazine"],extra:DEPTH.joinder.impact},
-  {id:"tro",title:"TRO阶段 · 保全与保证金",quote:freeze,source:"现有清单／冻结快速初判；资产与保证金专题",cases:DEPTH.assets.cases,extra:DEPTH.assets.impact},
-  {id:"pi",title:"PI阶段 · 举证升级",quote:DEPTH["tro-pi"].impact,source:"临时与初步禁令专题／对被告的影响",cases:DEPTH["tro-pi"].cases,extra:DEPTH["tro-pi"].contrast},
-  {id:"default",title:"缺席后 · 赔偿核算与Rule 60(b)窗口",quote:DEPTH.damages.impact,source:"缺席赔偿与利润专题；境外送达专题",cases:["kangol","adidas-11th-pending","huajie-default-damages"],extra:DEPTH.service.impact}
+  {id:"pre",title:"立案前 · 名单与证据",quote:daily,source:"《卖家风险防范与应急自查清单》“日常合规留证”项；被告合并专题",cases:["advance-magazine"],extra:DEPTH.joinder.impact},
+  {id:"tro",title:"TRO 阶段 · 保全与保证金",quote:freeze,source:"《卖家风险防范与应急自查清单》“冻结依据与资金影响核查”项；资产与保证金专题",cases:DEPTH.assets.cases,extra:DEPTH.assets.impact},
+  {id:"pi",title:"PI 阶段 · 举证升级",quote:DEPTH["tro-pi"].impact,source:"临时与初步禁令专题／对被告的影响",cases:DEPTH["tro-pi"].cases,extra:DEPTH["tro-pi"].contrast},
+  {id:"default",title:"缺席后 · 赔偿核算与第60(b)条撤销救济",quote:DEPTH.damages.impact,source:"缺席赔偿与利润专题；境外送达专题",cases:["kangol","adidas-11th-pending","huajie-default-damages"],extra:DEPTH.service.impact}
  ];
  el("v16-action-stages").innerHTML=api.stages.map(function(s){return "<article class='card v16-stage' id='v16-stage-"+s.id+"' data-source='"+esc(s.source)+"'><h3>"+esc(s.title)+"</h3><p>"+esc(s.quote)+"</p><p>"+esc(s.extra)+"</p><p class='v16-note'>来源："+esc(s.source)+"</p>"+sourceButtons(s.cases)+"</article>"}).join("");
  var heading=el("caseCards").previousElementSibling;var cardHost=el("caseCards");if(heading&&heading.classList.contains("section-title"))sec.append(heading);sec.append(cardHost);
@@ -133,7 +133,7 @@ function actions(){
 }
 function foldOverview(){
  if(el("v16-overview-details"))return;var host=el("view-overview"),first=host.querySelector(".section-title");if(!first)return;
- var details=document.createElement("details");details.id="v16-overview-details";details.className="v16-details";details.innerHTML="<summary>展开图表与裁判依据（01／02／03）</summary>";
+ var details=document.createElement("details");details.id="v16-overview-details";details.className="v16-details";details.innerHTML="<summary>统计图表与裁判依据</summary>";
  first.before(details);var n=first;while(n){var next=n.nextSibling;details.append(n);n=next}
 }
 function navigation(){
@@ -152,12 +152,12 @@ function navigation(){
 }
 function foot(){
  var f=document.querySelector(".footgrid");if(!f)return;
- f.querySelectorAll("div").forEach(function(n){var b=n.querySelector("b");if(b&&b.textContent==="权利类型线索")n.innerHTML="<b>权利类型线索</b><br>2026年版权相关628件（21.2%）、商标相关176件（5.9%）、专利相关94件（3.2%）、其他案件2,071件（69.8%），分母均为2,969。其他案件未能确认权利类型，不代表商标。分类沿用现有逐案映射，不新增外部采集。分项百分比四舍五入后可能有尾差。<br><a href='https://worldtro.com/troyear/' target='_blank'>WorldTRO年度列表</a>"});
- if(!el("v16-footer-extra")){var p=document.createElement("div");p.id="v16-footer-extra";p.innerHTML="<b>本轮范围</b><br>A档修改已实施；B档仅交付实施方案，未执行法官采样、外部补齐或数据管道重构。TRO／PI获准率暂不计算；和解金额及平均和解额不展示；实时覆盖率无法计算。";f.append(p)}
+ f.querySelectorAll("div").forEach(function(n){var b=n.querySelector("b");if(b&&b.textContent==="权利类型线索")n.innerHTML="<b>权利类型线索</b><br>2026年版权相关628件（21.2%）、商标相关176件（5.9%）、专利相关94件（3.2%）、其他案件2,071件（69.8%），分母均为2,969。其他案件未能确认权利类型，不代表商标。分类沿用现有逐案映射，不新增外部采集。分项百分比四舍五入后可能有尾差。<br><a href='https://worldtro.com/troyear/' target='_blank'>WorldTRO 年度列表</a>"});
+ if(!el("v16-footer-extra")){var p=document.createElement("div");p.id="v16-footer-extra";p.innerHTML="<b>数据范围与未开展事项</b><br>法官抽样、外部补齐和数据处理流程调整尚未开展。临时禁令／初步禁令获准率暂不计算。和解金额及平均和解额不展示。实时覆盖率无法计算。";f.append(p)}
 }
 function normalizedOpenCase(){
  var old=openCase;openCase=function(id){old(id);var m=api.metadata[id];if(!m)return;
- var d=document.createElement("div");d.id="v16-date-meta";d.className="drow";d.innerHTML="<small>日期解析与证据等级</small><p>"+esc(m.dateType==="range"?"原字段为日期区间："+m.dateStart+"至"+m.dateEnd:m.dateType==="single"?"原字段为单日："+m.dateStart:"原日期未能明确解析，保留原值："+m.dateOriginal)+"</p><p>"+esc(m.dateCheck||"")+"<br>"+esc(m.evidenceLevel?["","一级","二级","三级","四级"][m.evidenceLevel]+"证据 · "+m.evidenceOriginal:m.evidenceOriginal)+"<br>sourceClass="+esc(m.sourceClass)+"</p>";el("dbody").append(d)};
+ var d=document.createElement("div");d.id="v16-date-meta";d.className="drow";d.innerHTML="<small>日期与证据来源</small><p>"+esc(m.dateType==="range"?"记录期间："+m.dateStart+"至"+m.dateEnd:m.dateType==="single"?"记录日期："+m.dateStart:"日期信息（依据待核对）："+m.dateOriginal)+"</p><p>"+esc(m.dateCheck||"")+"<br>"+esc(m.evidenceLevel?["","一级","二级","三级","四级"][m.evidenceLevel]+"证据 · "+m.evidenceOriginal:m.evidenceOriginal)+"<br>来源类别："+esc(({official:"官方来源","court-copy":"法院文书公开副本","third-party":"第三方来源",unknown:"未明确"})[m.sourceClass])+"</p>";el("dbody").append(d)};
 }
 function hooks(){
  var oldSource=v15SourceCharts;v15SourceCharts=function(){oldSource();rightsChart()};
@@ -169,15 +169,15 @@ function hooks(){
 function table(headers,rows){return "<table><thead><tr>"+headers.map(function(t){return "<th>"+esc(t)+"</th>"}).join("")+"</tr></thead><tbody>"+rows.map(function(r){return "<tr>"+r.map(function(t){return "<td>"+esc(t)+"</td>"}).join("")+"</tr>"}).join("")+"</tbody></table>"}
 function buildPrintReport(){
  var old=el("v16-print-report");if(old)old.remove();var sec=document.createElement("section");sec.id="v16-print-report";sec.className="v16-print-only v16-print-report";
- var body="<h1>美国批量侵权诉讼趋势报告</h1><p>V1.6 A档修订版 · 主统计截至2026年11月25日 · 修订日期2026年12月4日</p>";
+ var body="<h1>"+window.V16ReportConfig.reportTitle+"</h1><p>"+window.V16ReportConfig.name+" · 主统计截至2026年11月25日 · 修订日期"+window.V16ReportConfig.day+"</p>";
  body+="<h2>结论与口径</h2>"+table(["2026年收录案件","案件数量同比","已识别版权相关案件","伊利诺伊北区占比"],[["2,969","+30.6%","628","79.0%"]])+"<p class='print-note'>计量单位为案件（案号），非被告店铺数；两者变动方向未必一致。</p>";
  body+=document.querySelector(".risk-alerts").outerHTML;
- body+="<section class='print-section'><h2>发生了什么</h2><p>"+esc(quarterText)+"</p>"+table(["期间","2025年同期","2026年同期"],[["第一季度",528,729],["第二季度",575,822],["第三季度",708,835],["第四季度截至11月25日",462,583]])+"<p class='print-note'>2025年全年2,547件；同期2,273件，相差274件。</p><h3>现有四分类</h3>"+table(["分类","件数","占比"],rightsRows().map(function(r){return [r.name,num(r.value),r.pct+"%"]}))+"<p class='print-note'>分母2,969；其他案件未能确认权利类型，不代表商标。</p></section>";
- body+="<section class='print-section'><h2>谁在发起、在哪里</h2><h3>品牌专项观察</h3><p class='print-note'>"+esc(brandScope+" "+brandDate+" "+brandMonths)+"</p>"+table(["品牌","2025全年月均（12个月）","2026年1–8月月均（8个月）"],R.brands.brandRows.map(function(b){return [b.brand,(b["2025"]/12).toFixed(2),(b["2026"]/8).toFixed(2)]}))+"<h3>律所Top10</h3>"+table(["律所","件数","占比"],api.firms.map(function(r){return [r.name,num(r.value),r.share.toFixed(1)+"%"]}))+"<p class='print-note'>"+esc(firmScope)+"</p><h3>法院地区</h3>"+table(["法院","2025年同期","2026年同期"],GEO.districts.map(function(d){var a=0,b=0;Object.entries(d.quarters).forEach(function(x){if(x[0].slice(0,4)==="2025")a+=x[1];else b+=x[1]});return [UNIFIED.court_names[d.code]||d.name,a,b]}))+"<p class='print-note'>"+esc(smallN)+"</p></section>";
- body+="<section class='print-section'><h2>法院怎么审</h2>"+Object.keys(DEPTH).map(function(id){var t=DEPTH[id];return "<article class='print-theme'><h3>"+esc(t.title)+"</h3><p>"+esc(t.lead)+"</p><p>"+esc(t.mechanism)+"</p><p>"+esc(t.contrast)+"</p><p><b>对被告的影响：</b>"+esc(t.impact)+"</p></article>"}).join("")+"</section>";
- body+="<section class='print-section'><h2>我们怎么做</h2>"+api.stages.map(function(t){return "<article class='print-stage'><h3>"+esc(t.title)+"</h3><p>"+esc(t.quote)+"</p><p>"+esc(t.extra)+"</p><p class='print-note'>来源："+esc(t.source)+"；对应档案："+esc(t.cases.map(function(id){var c=CASES.cases.find(function(c){return c.id===id});return c?c.title:id}).join("；"))+"</p></article>"}).join("")+"</section>";
- body+="<section class='print-section' id='v16-print-cases'><h2>个案证据库 · 31份档案</h2><p class='print-note'>"+esc(archiveScope+" "+archiveBias)+"</p>"+CASES.cases.map(function(c,i){var m=api.metadata[c.id];return "<article class='print-case' data-print-case='"+esc(c.id)+"'><h3>"+(i+1)+". "+esc(c.title)+"</h3><div class='print-key'><b>案号：</b><span data-print-field='caseNo'>"+esc(c.caseNo)+"</span><br><b>法院：</b><span data-print-field='court'>"+esc(c.court)+"</span><br><b>日期：</b><span data-print-field='date'>"+esc(c.date)+"</span><br><b>裁判结果：</b><span data-print-field='outcomeLabel'>"+esc(c.outcomeLabel)+"</span></div>"+(m.dateCheck?"<p class='print-note'>"+esc(m.dateCheck)+"</p>":"")+"<p><b>核心争点：</b>"+esc(c.issue)+"</p><p><b>法院处理：</b>"+esc(c.decision)+"</p><p class='print-note'>"+esc(m.evidenceLevel?["","一级","二级","三级","四级"][m.evidenceLevel]+"证据 · "+m.evidenceOriginal:m.evidenceOriginal)+"</p>"+c.sources.map(function(t){return "<p class='print-source'><a href='"+esc(t.url)+"'>"+esc(t.label)+"</a></p>"}).join("")+"</article>"}).join("")+"</section>";
- body+="<section class='print-section'><h2>数据来源与统计口径</h2>"+document.querySelector(".footgrid").outerHTML+"</section>";sec.innerHTML=body;document.body.append(sec);api.printCaseCount=sec.querySelectorAll("[data-print-case]").length;
+ body+="<section class='print-section'><h2>诉讼活动</h2><p>"+esc(quarterText)+"</p>"+table(["期间","2025年同期","2026年同期"],[["第一季度",528,729],["第二季度",575,822],["第三季度",708,835],["第四季度截至11月25日",462,583]])+"<p class='print-note'>2025年全年2,547件；同期2,273件，相差274件。</p><h3>现有四分类</h3>"+table(["分类","件数","占比"],rightsRows().map(function(r){return [r.name,num(r.value),r.pct+"%"]}))+"<p class='print-note'>分母2,969；其他案件未能确认权利类型，不代表商标。</p></section>";
+ body+="<section class='print-section'><h2>原告与地域分布</h2><h3>品牌专项观察</h3><p class='print-note'>"+esc(brandScope+" "+brandDate+" "+brandMonths)+"</p>"+table(["品牌","2025全年月均（12个月）","2026年1–8月月均（8个月）"],R.brands.brandRows.map(function(b){return [b.brand,(b["2025"]/12).toFixed(2),(b["2026"]/8).toFixed(2)]}))+"<h3>律所 Top10</h3>"+table(["律所","件数","占比"],api.firms.map(function(r){return [r.name,num(r.value),r.share.toFixed(1)+"%"]}))+"<p class='print-note'>"+esc(firmScope)+"</p><h3>法院地区</h3>"+table(["法院","2025年同期","2026年同期"],GEO.districts.map(function(d){var a=0,b=0;Object.entries(d.quarters).forEach(function(x){if(x[0].slice(0,4)==="2025")a+=x[1];else b+=x[1]});return [UNIFIED.court_names[d.code]||d.name,a,b]}))+"<p class='print-note'>"+esc(smallN)+"</p></section>";
+ body+="<section class='print-section'><h2>法院审查</h2>"+Object.keys(DEPTH).map(function(id){var t=DEPTH[id];return "<article class='print-theme'><h3>"+esc(t.title)+"</h3><p>"+esc(t.lead)+"</p><p>"+esc(t.mechanism)+"</p><p>"+esc(t.contrast)+"</p><p><b>对被告的影响：</b>"+esc(t.impact)+"</p></article>"}).join("")+"</section>";
+ body+="<section class='print-section'><h2>被告应对</h2>"+api.stages.map(function(t){return "<article class='print-stage'><h3>"+esc(t.title)+"</h3><p>"+esc(t.quote)+"</p><p>"+esc(t.extra)+"</p><p class='print-note'>来源："+esc(t.source)+"；对应档案："+esc(t.cases.map(function(id){var c=CASES.cases.find(function(c){return c.id===id});return c?c.title:id}).join("；"))+"</p></article>"}).join("")+"</section>";
+ body+="<section class='print-section' id='v16-print-cases'><h2>个案证据库</h2><p class='print-note'>"+esc(archiveScope+" "+archiveBias)+"</p>"+CASES.cases.map(function(c,i){var m=api.metadata[c.id];return "<article class='print-case' data-print-case='"+esc(c.id)+"'><h3>"+(i+1)+". "+esc(c.title)+"</h3><div class='print-key'><b>案号：</b><span data-print-field='caseNo'>"+esc(c.caseNo)+"</span><br><b>法院：</b><span data-print-field='court'>"+esc(c.court)+"</span><br><b>日期：</b><span data-print-field='date'>"+esc(c.date)+"</span><br><b>裁判结果：</b><span data-print-field='outcomeLabel'>"+esc(c.outcomeLabel)+"</span></div>"+(m.dateCheck?"<p class='print-note'>"+esc(m.dateCheck)+"</p>":"")+"<p><b>核心争点：</b>"+esc(c.issue)+"</p><p><b>法院处理：</b>"+esc(c.decision)+"</p><p class='print-note'>"+esc(m.evidenceLevel?["","一级","二级","三级","四级"][m.evidenceLevel]+"证据 · "+m.evidenceOriginal:m.evidenceOriginal)+"</p>"+c.sources.map(function(t){return "<p class='print-source'><a href='"+esc(t.url)+"'>"+esc(t.label)+"</a></p>"}).join("")+"</article>"}).join("")+"</section>";
+ body+="<section class='print-section'><h2>数据来源与统计口径</h2>"+document.querySelector(".footgrid").outerHTML+"</section>";sec.innerHTML=body;document.body.append(sec);api.printCaseCount=sec.querySelectorAll("[data-print-case]").length;window.V16Language.apply();
 }
 api.buildPrintReport=buildPrintReport;
 function cleanRetiredDisplayLabels(){
@@ -191,11 +191,11 @@ function insert(){
  if(!el("mapPeriod")||!el("releaseStamp")||typeof CASES==="undefined"||!CASES||typeof UNIFIED==="undefined"||!el("caseCards"))return;
  installed=true;
  metadata();narratives();notes();actions();foldOverview();navigation();hooks();normalizedOpenCase();firmData();firms();brandLabels();mapLabels();bubbleLabels();rightsChart();foot();cleanRetiredDisplayLabels();
- var stamp=el("releaseStamp");stamp.querySelector("strong").textContent=api.version;stamp.querySelector("span").textContent="2026年12月4日";
+ var stamp=el("releaseStamp");stamp.querySelector("strong").textContent=api.version;stamp.querySelector("span").textContent=window.V16ReportConfig.day;
  if(!stamp.querySelector("a[href*='/v1.5/']")){var a=document.createElement("a");a.href="/schedule-a-dashboard/versions/v1.5/";a.textContent="V1.5 历史版本";stamp.append(a)}
- document.title="美国批量侵权诉讼趋势报告｜"+api.version;
- document.querySelector(".footer>div").textContent="美国批量侵权诉讼趋势报告 · "+api.version+" · 2026年12月4日";
- var button=document.createElement("button");button.id="v16-print-button";button.className="ghost v16-print-button";button.textContent="打印／导出PDF";button.onclick=function(){buildPrintReport();window.print()};document.querySelector(".topright").append(button);var pdf=document.createElement("a");pdf.id="v16-pdf-download";pdf.className="ghost";pdf.href="/schedule-a-dashboard/versions/v1.6/ScheduleA_V1.6.pdf";pdf.textContent="下载PDF";document.querySelector(".topright").append(pdf);
+ document.title=window.V16ReportConfig.title;
+ document.querySelector(".footer>div").textContent=window.V16ReportConfig.footer;
+ var button=document.createElement("button");button.id="v16-print-button";button.className="ghost v16-print-button";button.textContent="打印报告";button.onclick=function(){buildPrintReport();window.print()};document.querySelector(".topright").append(button);var pdf=document.createElement("a");pdf.id="v16-pdf-download";pdf.className="ghost";pdf.href="/schedule-a-dashboard/versions/v1.6-text/ScheduleA_V1.6.pdf";pdf.textContent="下载 PDF 报告";document.querySelector(".topright").append(pdf);
  buildPrintReport();window.addEventListener("beforeprint",buildPrintReport);
  document.documentElement.dataset.v16Ready="true";api.ready=true;
  }catch(e){installed=false;api.lastError=String(e.stack||e);console.error("V1.6 installation",e)}
