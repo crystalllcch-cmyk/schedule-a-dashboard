@@ -1,0 +1,733 @@
+{
+  "checks": [
+    {
+      "name": "all chart options unchanged",
+      "passed": true
+    },
+    {
+      "name": "all raw objects unchanged",
+      "passed": true
+    },
+    {
+      "name": "all dossier data and sources unchanged",
+      "passed": true
+    },
+    {
+      "name": "date and evidence metadata unchanged",
+      "passed": true
+    },
+    {
+      "name": "navigation order unchanged",
+      "passed": true
+    },
+    {
+      "name": "all filter values unchanged",
+      "passed": true
+    },
+    {
+      "name": "body element tags ids and classes unchanged",
+      "passed": true
+    },
+    {
+      "name": "six professional navigation labels",
+      "passed": true
+    },
+    {
+      "name": "view opens overview",
+      "passed": true
+    },
+    {
+      "name": "hash overview",
+      "passed": true
+    },
+    {
+      "name": "clean visible prose overview",
+      "passed": true
+    },
+    {
+      "name": "deep link reload overview",
+      "passed": true
+    },
+    {
+      "name": "view opens activity",
+      "passed": true
+    },
+    {
+      "name": "hash activity",
+      "passed": true
+    },
+    {
+      "name": "clean visible prose activity",
+      "passed": true
+    },
+    {
+      "name": "deep link reload activity",
+      "passed": true
+    },
+    {
+      "name": "view opens brands",
+      "passed": true
+    },
+    {
+      "name": "hash brands",
+      "passed": true
+    },
+    {
+      "name": "clean visible prose brands",
+      "passed": true
+    },
+    {
+      "name": "deep link reload brands",
+      "passed": true
+    },
+    {
+      "name": "view opens courts",
+      "passed": true
+    },
+    {
+      "name": "hash courts",
+      "passed": true
+    },
+    {
+      "name": "clean visible prose courts",
+      "passed": true
+    },
+    {
+      "name": "deep link reload courts",
+      "passed": true
+    },
+    {
+      "name": "view opens actions",
+      "passed": true
+    },
+    {
+      "name": "hash actions",
+      "passed": true
+    },
+    {
+      "name": "clean visible prose actions",
+      "passed": true
+    },
+    {
+      "name": "deep link reload actions",
+      "passed": true
+    },
+    {
+      "name": "view opens casefiles",
+      "passed": true
+    },
+    {
+      "name": "hash casefiles",
+      "passed": true
+    },
+    {
+      "name": "clean visible prose casefiles",
+      "passed": true
+    },
+    {
+      "name": "deep link reload casefiles",
+      "passed": true
+    },
+    {
+      "name": "clean court topic jurisdiction",
+      "passed": true
+    },
+    {
+      "name": "clean court topic service",
+      "passed": true
+    },
+    {
+      "name": "clean court topic joinder",
+      "passed": true
+    },
+    {
+      "name": "clean court topic tro-pi",
+      "passed": true
+    },
+    {
+      "name": "clean court topic assets",
+      "passed": true
+    },
+    {
+      "name": "clean court topic damages",
+      "passed": true
+    },
+    {
+      "name": "clean court topic judge-practice",
+      "passed": true
+    },
+    {
+      "name": "service filter count unchanged",
+      "passed": true
+    },
+    {
+      "name": "drawer clean smart-study",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained smart-study",
+      "passed": true
+    },
+    {
+      "name": "reader date heading smart-study",
+      "passed": true
+    },
+    {
+      "name": "drawer closes smart-study",
+      "passed": true
+    },
+    {
+      "name": "drawer clean liu-monthly",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained liu-monthly",
+      "passed": true
+    },
+    {
+      "name": "reader date heading liu-monthly",
+      "passed": true
+    },
+    {
+      "name": "drawer closes liu-monthly",
+      "passed": true
+    },
+    {
+      "name": "drawer clean kangol",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained kangol",
+      "passed": true
+    },
+    {
+      "name": "reader date heading kangol",
+      "passed": true
+    },
+    {
+      "name": "drawer closes kangol",
+      "passed": true
+    },
+    {
+      "name": "drawer clean intercontinental",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained intercontinental",
+      "passed": true
+    },
+    {
+      "name": "reader date heading intercontinental",
+      "passed": true
+    },
+    {
+      "name": "drawer closes intercontinental",
+      "passed": true
+    },
+    {
+      "name": "drawer clean hublot",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained hublot",
+      "passed": true
+    },
+    {
+      "name": "reader date heading hublot",
+      "passed": true
+    },
+    {
+      "name": "drawer closes hublot",
+      "passed": true
+    },
+    {
+      "name": "drawer clean duoleduo",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained duoleduo",
+      "passed": true
+    },
+    {
+      "name": "reader date heading duoleduo",
+      "passed": true
+    },
+    {
+      "name": "drawer closes duoleduo",
+      "passed": true
+    },
+    {
+      "name": "drawer clean nike-schelp",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained nike-schelp",
+      "passed": true
+    },
+    {
+      "name": "reader date heading nike-schelp",
+      "passed": true
+    },
+    {
+      "name": "drawer closes nike-schelp",
+      "passed": true
+    },
+    {
+      "name": "drawer clean nike-lanahan",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained nike-lanahan",
+      "passed": true
+    },
+    {
+      "name": "reader date heading nike-lanahan",
+      "passed": true
+    },
+    {
+      "name": "drawer closes nike-lanahan",
+      "passed": true
+    },
+    {
+      "name": "drawer clean edtx-liu",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained edtx-liu",
+      "passed": true
+    },
+    {
+      "name": "reader date heading edtx-liu",
+      "passed": true
+    },
+    {
+      "name": "drawer closes edtx-liu",
+      "passed": true
+    },
+    {
+      "name": "drawer clean goodegg",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained goodegg",
+      "passed": true
+    },
+    {
+      "name": "reader date heading goodegg",
+      "passed": true
+    },
+    {
+      "name": "drawer closes goodegg",
+      "passed": true
+    },
+    {
+      "name": "drawer clean steel-city",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained steel-city",
+      "passed": true
+    },
+    {
+      "name": "reader date heading steel-city",
+      "passed": true
+    },
+    {
+      "name": "drawer closes steel-city",
+      "passed": true
+    },
+    {
+      "name": "drawer clean tang",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained tang",
+      "passed": true
+    },
+    {
+      "name": "reader date heading tang",
+      "passed": true
+    },
+    {
+      "name": "drawer closes tang",
+      "passed": true
+    },
+    {
+      "name": "drawer clean milwaukee",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained milwaukee",
+      "passed": true
+    },
+    {
+      "name": "reader date heading milwaukee",
+      "passed": true
+    },
+    {
+      "name": "drawer closes milwaukee",
+      "passed": true
+    },
+    {
+      "name": "drawer clean daisili",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained daisili",
+      "passed": true
+    },
+    {
+      "name": "reader date heading daisili",
+      "passed": true
+    },
+    {
+      "name": "drawer closes daisili",
+      "passed": true
+    },
+    {
+      "name": "drawer clean coules",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained coules",
+      "passed": true
+    },
+    {
+      "name": "reader date heading coules",
+      "passed": true
+    },
+    {
+      "name": "drawer closes coules",
+      "passed": true
+    },
+    {
+      "name": "drawer clean kurtulus",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained kurtulus",
+      "passed": true
+    },
+    {
+      "name": "reader date heading kurtulus",
+      "passed": true
+    },
+    {
+      "name": "drawer closes kurtulus",
+      "passed": true
+    },
+    {
+      "name": "drawer clean shangyou-jiayi",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained shangyou-jiayi",
+      "passed": true
+    },
+    {
+      "name": "reader date heading shangyou-jiayi",
+      "passed": true
+    },
+    {
+      "name": "drawer closes shangyou-jiayi",
+      "passed": true
+    },
+    {
+      "name": "drawer clean louis-poulsen",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained louis-poulsen",
+      "passed": true
+    },
+    {
+      "name": "reader date heading louis-poulsen",
+      "passed": true
+    },
+    {
+      "name": "drawer closes louis-poulsen",
+      "passed": true
+    },
+    {
+      "name": "drawer clean wood-3d-cir",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained wood-3d-cir",
+      "passed": true
+    },
+    {
+      "name": "reader date heading wood-3d-cir",
+      "passed": true
+    },
+    {
+      "name": "drawer closes wood-3d-cir",
+      "passed": true
+    },
+    {
+      "name": "drawer clean jacki-easlick",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained jacki-easlick",
+      "passed": true
+    },
+    {
+      "name": "reader date heading jacki-easlick",
+      "passed": true
+    },
+    {
+      "name": "drawer closes jacki-easlick",
+      "passed": true
+    },
+    {
+      "name": "drawer clean adidas-11th-pending",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained adidas-11th-pending",
+      "passed": true
+    },
+    {
+      "name": "reader date heading adidas-11th-pending",
+      "passed": true
+    },
+    {
+      "name": "drawer closes adidas-11th-pending",
+      "passed": true
+    },
+    {
+      "name": "drawer clean plout-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained plout-rule20",
+      "passed": true
+    },
+    {
+      "name": "reader date heading plout-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer closes plout-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer clean dolls-kill",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained dolls-kill",
+      "passed": true
+    },
+    {
+      "name": "reader date heading dolls-kill",
+      "passed": true
+    },
+    {
+      "name": "drawer closes dolls-kill",
+      "passed": true
+    },
+    {
+      "name": "drawer clean abc-corp-i-appeal-2025",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained abc-corp-i-appeal-2025",
+      "passed": true
+    },
+    {
+      "name": "reader date heading abc-corp-i-appeal-2025",
+      "passed": true
+    },
+    {
+      "name": "drawer closes abc-corp-i-appeal-2025",
+      "passed": true
+    },
+    {
+      "name": "drawer clean dyson-profits",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained dyson-profits",
+      "passed": true
+    },
+    {
+      "name": "reader date heading dyson-profits",
+      "passed": true
+    },
+    {
+      "name": "drawer closes dyson-profits",
+      "passed": true
+    },
+    {
+      "name": "drawer clean huajie-default-damages",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained huajie-default-damages",
+      "passed": true
+    },
+    {
+      "name": "reader date heading huajie-default-damages",
+      "passed": true
+    },
+    {
+      "name": "drawer closes huajie-default-damages",
+      "passed": true
+    },
+    {
+      "name": "drawer clean forcel-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained forcel-rule20",
+      "passed": true
+    },
+    {
+      "name": "reader date heading forcel-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer closes forcel-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer clean glitch-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained glitch-rule20",
+      "passed": true
+    },
+    {
+      "name": "reader date heading glitch-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer closes glitch-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer clean chrome-hearts-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained chrome-hearts-rule20",
+      "passed": true
+    },
+    {
+      "name": "reader date heading chrome-hearts-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer closes chrome-hearts-rule20",
+      "passed": true
+    },
+    {
+      "name": "drawer clean dior-kocoras",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained dior-kocoras",
+      "passed": true
+    },
+    {
+      "name": "reader date heading dior-kocoras",
+      "passed": true
+    },
+    {
+      "name": "drawer closes dior-kocoras",
+      "passed": true
+    },
+    {
+      "name": "drawer clean advance-magazine",
+      "passed": true
+    },
+    {
+      "name": "drawer sources retained advance-magazine",
+      "passed": true
+    },
+    {
+      "name": "reader date heading advance-magazine",
+      "passed": true
+    },
+    {
+      "name": "drawer closes advance-magazine",
+      "passed": true
+    },
+    {
+      "name": "details collapsed initially",
+      "passed": true
+    },
+    {
+      "name": "details opens",
+      "passed": true
+    },
+    {
+      "name": "print and download labels distinct",
+      "passed": true
+    },
+    {
+      "name": "print button invokes printing",
+      "passed": true
+    },
+    {
+      "name": "print report clean",
+      "passed": true
+    },
+    {
+      "name": "31 printed dossiers retained",
+      "passed": true
+    },
+    {
+      "name": "PDF download points to revised artifact",
+      "passed": true
+    },
+    {
+      "name": "scope note retained v16-brand-months",
+      "passed": true
+    },
+    {
+      "name": "scope note retained v16-brand-date",
+      "passed": true
+    },
+    {
+      "name": "scope note retained v16-rights-denom",
+      "passed": true
+    },
+    {
+      "name": "scope note retained v16-history-note",
+      "passed": true
+    },
+    {
+      "name": "scope note retained v16-archive-bias",
+      "passed": true
+    },
+    {
+      "name": "scope note retained v16-unavailable",
+      "passed": true
+    },
+    {
+      "name": "one current version name",
+      "passed": true
+    },
+    {
+      "name": "one current release date",
+      "passed": true
+    },
+    {
+      "name": "prose sentences no more than 45 Chinese characters",
+      "passed": true
+    },
+    {
+      "name": "dump-dom ready",
+      "passed": true
+    },
+    {
+      "name": "no runtime errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}
