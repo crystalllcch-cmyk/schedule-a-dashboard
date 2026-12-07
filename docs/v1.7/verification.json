@@ -1,0 +1,1231 @@
+{
+  "checks": [
+    {
+      "name": "全部原始数据与31份档案保持一致",
+      "passed": true
+    },
+    {
+      "name": "日期及证据等级元数据保持一致",
+      "passed": true
+    },
+    {
+      "name": "全部图表option和数值保持一致",
+      "passed": true
+    },
+    {
+      "name": "六个主视图结构保持一致",
+      "passed": true
+    },
+    {
+      "name": "全部筛选值保持一致",
+      "passed": true
+    },
+    {
+      "name": "全部档案来源保持一致",
+      "passed": true
+    },
+    {
+      "name": "历史版本入口保持一致",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：V1.6 A档修订版",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：RELEASE_NAME='V1.1",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：RELEASE_DAY='2026年11月27日'",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：发生了什么",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：谁在发起、在哪里",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：法院怎么审",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：我们怎么做",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：来自UNIFIED",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：不过",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：更准确的变化是",
+      "passed": true
+    },
+    {
+      "name": "源码零残留：fonts.googleapis.com",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：V1.6 A档修订版",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：RELEASE_NAME='V1.1",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：RELEASE_DAY='2026年11月27日'",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：发生了什么",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：谁在发起、在哪里",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：法院怎么审",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：我们怎么做",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：来自UNIFIED",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：不过",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：更准确的变化是",
+      "passed": true
+    },
+    {
+      "name": "水合正文零残留：fonts.googleapis.com",
+      "passed": true
+    },
+    {
+      "name": "未新增body整体覆盖",
+      "passed": true
+    },
+    {
+      "name": "页面无字体或脚本外链",
+      "passed": true
+    },
+    {
+      "name": "无外部资源请求",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "六项导航统一",
+      "passed": true
+    },
+    {
+      "name": "视图显示：overview",
+      "passed": true
+    },
+    {
+      "name": "可见文本零禁词：overview",
+      "passed": true
+    },
+    {
+      "name": "hash：overview",
+      "passed": true
+    },
+    {
+      "name": "刷新深链还原：overview",
+      "passed": true
+    },
+    {
+      "name": "视图显示：activity",
+      "passed": true
+    },
+    {
+      "name": "可见文本零禁词：activity",
+      "passed": true
+    },
+    {
+      "name": "hash：activity",
+      "passed": true
+    },
+    {
+      "name": "刷新深链还原：activity",
+      "passed": true
+    },
+    {
+      "name": "视图显示：brands",
+      "passed": true
+    },
+    {
+      "name": "可见文本零禁词：brands",
+      "passed": true
+    },
+    {
+      "name": "hash：brands",
+      "passed": true
+    },
+    {
+      "name": "刷新深链还原：brands",
+      "passed": true
+    },
+    {
+      "name": "视图显示：courts",
+      "passed": true
+    },
+    {
+      "name": "可见文本零禁词：courts",
+      "passed": true
+    },
+    {
+      "name": "hash：courts",
+      "passed": true
+    },
+    {
+      "name": "刷新深链还原：courts",
+      "passed": true
+    },
+    {
+      "name": "视图显示：actions",
+      "passed": true
+    },
+    {
+      "name": "可见文本零禁词：actions",
+      "passed": true
+    },
+    {
+      "name": "hash：actions",
+      "passed": true
+    },
+    {
+      "name": "刷新深链还原：actions",
+      "passed": true
+    },
+    {
+      "name": "视图显示：casefiles",
+      "passed": true
+    },
+    {
+      "name": "可见文本零禁词：casefiles",
+      "passed": true
+    },
+    {
+      "name": "hash：casefiles",
+      "passed": true
+    },
+    {
+      "name": "刷新深链还原：casefiles",
+      "passed": true
+    },
+    {
+      "name": "三条结论标签为事实事实推断",
+      "passed": true
+    },
+    {
+      "name": "折叠默认收起",
+      "passed": true
+    },
+    {
+      "name": "折叠展开",
+      "passed": true
+    },
+    {
+      "name": "听众标题无内部编号",
+      "passed": true,
+      "detail": [
+        "诉讼活动：长期增长与近期变化",
+        "地域结构：伊利诺伊州为中心，其他州增长更快",
+        "法院审查：规则变化与个案适用",
+        "个案证据库",
+        "31份样本档案的争点与裁判结果",
+        "Smart Study｜中国被告邮件送达受到限制",
+        "Liu v. Monthly｜结账页面不足证明州内联系",
+        "Kangol｜未知地址送达须核勤勉调查",
+        "Intercontinental｜交易及地址调查均需要补强",
+        "Hublot｜销售联系不足允许另诉驳回",
+        "Duoleduo｜先获临时禁令后初步禁令被拒",
+        "Nike（Schelp）｜证据支持获得初步禁令救济",
+        "Nike（Lanahan）｜管辖及损害证明未通过审查",
+        "Liu（得州东区）｜冻结送达及临时禁令均被拒",
+        "GoodEgg｜缺席后仅保留一家店铺禁令",
+        "Steel City｜第三方误冻与送达遭到审查",
+        "Tang｜迟交证据未能推翻初步禁令",
+        "Milwaukee｜对出庭被告逐店审查侵权证据",
+        "Daisili｜本地程序不合规导致案件驳回",
+        "Coules｜无人抗辩情形下初步禁令获准",
+        "Kurtulus｜无人抗辩获初步禁令救济",
+        "Shangyou Jiayi｜广泛平台与资产限制未获准",
+        "Louis Poulsen｜原告败诉未必能够获得律师费",
+        "Wood｜合并争议须给出具体处理理由",
+        "Jacki Easlick｜维持对出庭被告拒发初步禁令",
+        "Adidas｜已完成辩论等待上诉裁判",
+        "PLOUT｜诉状阶段不当合并动议被驳回",
+        "Dolls Kill｜版权赔偿选择须重审证据",
+        "ABC Corp.｜现有技术支持维持非侵权判决",
+        "Dyson｜销售额与成本各有举证责任",
+        "Huajie｜缺席判决仍可只判最低赔偿",
+        "Forcel｜合并存疑拒发禁令并令说明",
+        "Glitch｜仅一家获禁令其余被告被排除",
+        "Chrome Hearts｜共同所有六名被告被拆至新案",
+        "Dior｜补强逐店地址调查后送达获准",
+        "Advance Magazine｜合并及侵权证明不足禁令被拒",
+        "选择一个案件气泡"
+      ]
+    },
+    {
+      "name": "注释KPI及口径字号至少12px",
+      "passed": true
+    },
+    {
+      "name": "主要结论字号至少14px",
+      "passed": true
+    },
+    {
+      "name": "深色主题保持",
+      "passed": true
+    },
+    {
+      "name": "专题无禁词：jurisdiction",
+      "passed": true
+    },
+    {
+      "name": "专题无禁词：service",
+      "passed": true
+    },
+    {
+      "name": "专题无禁词：joinder",
+      "passed": true
+    },
+    {
+      "name": "专题无禁词：tro-pi",
+      "passed": true
+    },
+    {
+      "name": "专题无禁词：assets",
+      "passed": true
+    },
+    {
+      "name": "专题无禁词：damages",
+      "passed": true
+    },
+    {
+      "name": "专题无禁词：judge-practice",
+      "passed": true
+    },
+    {
+      "name": "四阶段溯源保留",
+      "passed": true
+    },
+    {
+      "name": "境外送达10/31",
+      "passed": true
+    },
+    {
+      "name": "列表31份",
+      "passed": true
+    },
+    {
+      "name": "气泡31份",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：smart-study",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：smart-study",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：smart-study",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：smart-study",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：liu-monthly",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：liu-monthly",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：liu-monthly",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：liu-monthly",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：kangol",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：kangol",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：kangol",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：kangol",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：intercontinental",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：intercontinental",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：intercontinental",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：intercontinental",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：hublot",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：hublot",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：hublot",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：hublot",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：duoleduo",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：duoleduo",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：duoleduo",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：duoleduo",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：nike-schelp",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：nike-schelp",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：nike-schelp",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：nike-schelp",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：nike-lanahan",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：nike-lanahan",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：nike-lanahan",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：nike-lanahan",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：edtx-liu",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：edtx-liu",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：edtx-liu",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：edtx-liu",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：goodegg",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：goodegg",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：goodegg",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：goodegg",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：steel-city",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：steel-city",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：steel-city",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：steel-city",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：tang",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：tang",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：tang",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：tang",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：milwaukee",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：milwaukee",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：milwaukee",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：milwaukee",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：daisili",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：daisili",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：daisili",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：daisili",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：coules",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：coules",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：coules",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：coules",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：kurtulus",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：kurtulus",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：kurtulus",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：kurtulus",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：shangyou-jiayi",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：shangyou-jiayi",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：shangyou-jiayi",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：shangyou-jiayi",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：louis-poulsen",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：louis-poulsen",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：louis-poulsen",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：louis-poulsen",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：wood-3d-cir",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：wood-3d-cir",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：wood-3d-cir",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：wood-3d-cir",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：jacki-easlick",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：jacki-easlick",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：jacki-easlick",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：jacki-easlick",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：adidas-11th-pending",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：adidas-11th-pending",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：adidas-11th-pending",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：adidas-11th-pending",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：plout-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：plout-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：plout-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：plout-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：dolls-kill",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：dolls-kill",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：dolls-kill",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：dolls-kill",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：abc-corp-i-appeal-2025",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：abc-corp-i-appeal-2025",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：abc-corp-i-appeal-2025",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：abc-corp-i-appeal-2025",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：dyson-profits",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：dyson-profits",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：dyson-profits",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：dyson-profits",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：huajie-default-damages",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：huajie-default-damages",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：huajie-default-damages",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：huajie-default-damages",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：forcel-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：forcel-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：forcel-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：forcel-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：glitch-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：glitch-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：glitch-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：glitch-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：chrome-hearts-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：chrome-hearts-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：chrome-hearts-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：chrome-hearts-rule20",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：dior-kocoras",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：dior-kocoras",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：dior-kocoras",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：dior-kocoras",
+      "passed": true
+    },
+    {
+      "name": "抽屉打开：advance-magazine",
+      "passed": true
+    },
+    {
+      "name": "抽屉文字：advance-magazine",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源日期：advance-magazine",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭：advance-magazine",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 jurisdiction title",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 jurisdiction lead",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 jurisdiction mechanism",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 jurisdiction contrast",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 jurisdiction impact",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 service title",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 service lead",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 service mechanism",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 service contrast",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 service impact",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 joinder title",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 joinder lead",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 joinder mechanism",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 joinder contrast",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 joinder impact",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 tro-pi title",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 tro-pi lead",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 tro-pi mechanism",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 tro-pi contrast",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 tro-pi impact",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 assets title",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 assets lead",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 assets mechanism",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 assets contrast",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 assets impact",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 damages title",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 damages lead",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 damages mechanism",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 damages contrast",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 damages impact",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 judge-practice title",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 judge-practice lead",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 judge-practice mechanism",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 judge-practice contrast",
+      "passed": true
+    },
+    {
+      "name": "专题新分析 judge-practice impact",
+      "passed": true
+    },
+    {
+      "name": "品牌新分析 Dior",
+      "passed": true
+    },
+    {
+      "name": "品牌新分析 Chrome Hearts",
+      "passed": true
+    },
+    {
+      "name": "品牌新分析 Louis Vuitton",
+      "passed": true
+    },
+    {
+      "name": "品牌新分析 Stüssy",
+      "passed": true
+    },
+    {
+      "name": "品牌新分析 Gucci",
+      "passed": true
+    },
+    {
+      "name": "事前阶段没有分案和冻结返还错放",
+      "passed": true
+    },
+    {
+      "name": "全部手写阶段分析落地",
+      "passed": true
+    },
+    {
+      "name": "未使用强制断句器",
+      "passed": true
+    },
+    {
+      "name": "同步打印首部版本",
+      "passed": true
+    },
+    {
+      "name": "打印章节与六导航一致",
+      "passed": true,
+      "detail": [
+        "结论与口径",
+        "诉讼活动",
+        "原告与地域分布",
+        "法院审查",
+        "被告应对",
+        "个案证据库",
+        "数据来源与统计口径"
+      ]
+    },
+    {
+      "name": "同步打印无禁词",
+      "passed": true
+    },
+    {
+      "name": "同步打印无元讨论",
+      "passed": true
+    },
+    {
+      "name": "同步printCaseCount=31",
+      "passed": true
+    },
+    {
+      "name": "打印品牌分析 Dior",
+      "passed": true
+    },
+    {
+      "name": "打印品牌分析 Chrome Hearts",
+      "passed": true
+    },
+    {
+      "name": "打印品牌分析 Louis Vuitton",
+      "passed": true
+    },
+    {
+      "name": "打印品牌分析 Stüssy",
+      "passed": true
+    },
+    {
+      "name": "打印品牌分析 Gucci",
+      "passed": true
+    },
+    {
+      "name": "PDF含品牌与主要图表分析",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 jurisdiction title",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 jurisdiction lead",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 jurisdiction mechanism",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 jurisdiction contrast",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 jurisdiction impact",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 service title",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 service lead",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 service mechanism",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 service contrast",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 service impact",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 joinder title",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 joinder lead",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 joinder mechanism",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 joinder contrast",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 joinder impact",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 tro-pi title",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 tro-pi lead",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 tro-pi mechanism",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 tro-pi contrast",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 tro-pi impact",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 assets title",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 assets lead",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 assets mechanism",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 assets contrast",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 assets impact",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 damages title",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 damages lead",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 damages mechanism",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 damages contrast",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 damages impact",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 judge-practice title",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 judge-practice lead",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 judge-practice mechanism",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 judge-practice contrast",
+      "passed": true
+    },
+    {
+      "name": "打印新专题分析 judge-practice impact",
+      "passed": true
+    },
+    {
+      "name": "当前标题版本日期页脚同源",
+      "passed": true
+    },
+    {
+      "name": "打印按钮触发",
+      "passed": true
+    },
+    {
+      "name": "下载PDF按钮正确",
+      "passed": true
+    },
+    {
+      "name": "31份打印档案五项字段",
+      "passed": true
+    },
+    {
+      "name": "打印模式全部档案可见",
+      "passed": true
+    },
+    {
+      "name": "无浏览器运行错误",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

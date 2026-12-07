@@ -1,0 +1,125 @@
+{
+  "source": "embedded data/public_tro.json;公开收录明细",
+  "cutoff": "各年1月1日至11月25日",
+  "courts": {
+    "PA": {
+      "2025": {
+        "total": 8,
+        "firms": {
+          "GBC": 1,
+          "Whitewood": 1,
+          "Keith": 3,
+          "Ference": 2,
+          "Alioth Law": 1
+        }
+      },
+      "2026": {
+        "total": 260,
+        "firms": {
+          "--": 13,
+          "Flener": 7,
+          "Whitewood": 35,
+          "Keith": 142,
+          "Tina Z. Jin": 1,
+          "West Atlantic": 1,
+          "Stratum Law LLC": 5,
+          "John A. Schwab": 1,
+          "Getech Law": 10,
+          "NI WANG": 2,
+          "Qin Zhuang": 3,
+          "Aptum Law": 11,
+          "Yunting Law": 2,
+          "DNL ZITO": 3,
+          "Veritas": 1,
+          "Alioth Law": 1,
+          "David Gulbransen": 1,
+          "Ference": 18,
+          "Aronberg Goldgehn": 1,
+          "Summit Law": 1,
+          "Valley & Summit": 1
+        }
+      }
+    },
+    "NY": {
+      "2025": {
+        "total": 5,
+        "firms": {
+          "SRiplaw": 1,
+          "HSP": 1,
+          "Mark Bradford": 2,
+          "Doniger": 1
+        }
+      },
+      "2026": {
+        "total": 112,
+        "firms": {
+          "West Atlantic": 5,
+          "Whitewood": 63,
+          "BOIES": 23,
+          "Hucke & Sanker": 2,
+          "--": 5,
+          "GBC": 6,
+          "Baker Botts": 1,
+          "Thoits Law": 1,
+          "BISHOP": 3,
+          "McCulloch": 1,
+          "Verna Law": 1,
+          "CSG Law": 1
+        }
+      }
+    }
+  },
+  "ny_2026_quarters": {
+    "1": {
+      "total": 15,
+      "firms": {
+        "Whitewood": 11,
+        "BOIES": 2,
+        "BISHOP": 1,
+        "CSG Law": 1
+      }
+    },
+    "2": {
+      "total": 63,
+      "firms": {
+        "--": 4,
+        "Baker Botts": 1,
+        "BOIES": 10,
+        "Thoits Law": 1,
+        "Whitewood": 39,
+        "Hucke & Sanker": 1,
+        "GBC": 3,
+        "BISHOP": 2,
+        "McCulloch": 1,
+        "Verna Law": 1
+      }
+    },
+    "3": {
+      "total": 22,
+      "firms": {
+        "BOIES": 9,
+        "West Atlantic": 1,
+        "Whitewood": 8,
+        "--": 1,
+        "GBC": 3
+      }
+    },
+    "4": {
+      "total": 12,
+      "firms": {
+        "West Atlantic": 4,
+        "Whitewood": 5,
+        "BOIES": 2,
+        "Hucke & Sanker": 1
+      }
+    }
+  },
+  "calculations": {
+    "pa_keith_2025": 3,
+    "pa_keith_2026": 142,
+    "ny_whitewood_2026": 63,
+    "ny_boies_2026": 23,
+    "ny_q2_total": 63,
+    "ny_q2_whitewood": 39
+  }
+}
