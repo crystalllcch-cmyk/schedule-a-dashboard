@@ -53,6 +53,8 @@ function rewriteJS(s){
  const originalDateCheck=baseline.match(/m\.dateCheck="([^"]+)"/);
  if(originalDateCheck)s=s.replace(/m\.dateCheck="[^"]+"/,'m.dateCheck='+JSON.stringify(originalDateCheck[1]));
  // Current version labels share one text configuration; historical version links are untouched.
+ s=s.replace(/const SPECIFIED_RELEASE\s*=\s*(['"]).*?\1;/,'const SPECIFIED_RELEASE=window.V16ReportConfig.name;');
+ s=s.replace('<span>2026年11月27日</span>',"<span>'+window.V16ReportConfig.day+'</span>");
  s=s.replace(/const RELEASE_NAME\s*=\s*(['"]).*?\1;/,'const RELEASE_NAME=window.V16ReportConfig.name;').replace(/const RELEASE_DAY\s*=\s*(['"]).*?\1;/,'const RELEASE_DAY=window.V16ReportConfig.day;');
  s=s.replace(/var navSpec=\[\[.*?\]\];/,'var navSpec=window.V16ReportConfig.navigation;');
  s=s.replace(/version:\s*(['"])V1\.6 文案修订版\1/,'version:window.V16ReportConfig.name');

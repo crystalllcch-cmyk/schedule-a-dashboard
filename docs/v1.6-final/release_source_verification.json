@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "name": "生产HTML仅有两处已授权源头修改",
+      "passed": true
+    },
+    {
+      "name": "两个入口内容一致",
+      "passed": true
+    },
+    {
+      "name": "旧版本常量及旧日期零残留",
+      "passed": true
+    },
+    {
+      "name": "已验证PDF保持原文件",
+      "passed": true
+    },
+    {
+      "name": "init各次写入均直接使用当前版本配置",
+      "passed": true,
+      "detail": [
+        {
+          "name": "V1.6 文案修订版",
+          "day": "2026年12月4日"
+        },
+        {
+          "name": "V1.6 文案修订版",
+          "day": "2026年12月4日"
+        }
+      ]
+    },
+    {
+      "name": "视图及hash正常 overview",
+      "passed": true
+    },
+    {
+      "name": "视图及hash正常 activity",
+      "passed": true
+    },
+    {
+      "name": "视图及hash正常 brands",
+      "passed": true
+    },
+    {
+      "name": "视图及hash正常 courts",
+      "passed": true
+    },
+    {
+      "name": "视图及hash正常 actions",
+      "passed": true
+    },
+    {
+      "name": "视图及hash正常 casefiles",
+      "passed": true
+    },
+    {
+      "name": "法院审查深链刷新还原",
+      "passed": true
+    },
+    {
+      "name": "境外送达仍为10/31",
+      "passed": true
+    },
+    {
+      "name": "抽屉来源正常",
+      "passed": true
+    },
+    {
+      "name": "抽屉关闭正常",
+      "passed": true
+    },
+    {
+      "name": "当前标题版本戳页脚一致",
+      "passed": true
+    },
+    {
+      "name": "打印31份档案与版本正确",
+      "passed": true
+    },
+    {
+      "name": "无运行错误",
+      "passed": true
+    }
+  ],
+  "errors": []
+}
