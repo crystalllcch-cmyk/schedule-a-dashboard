@@ -1,0 +1,14 @@
+{
+  "cases_checked": 31,
+  "fields_per_case": [
+    "title",
+    "caseNo",
+    "court",
+    "date",
+    "outcomeLabel"
+  ],
+  "issues": [],
+  "banned_terms": [],
+  "pages": 24,
+  "complete": true
+}
