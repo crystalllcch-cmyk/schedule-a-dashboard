@@ -248,7 +248,7 @@ tbody tr:hover{background:#365f78}
 var installed=false;
 var api=window.V16Review={version:window.V16ReportConfig.name,metadata:{},checks:{},firms:[],stages:[]};
 var smallN="";
-var quarterText="一、二季度同比增幅分别为38.1%和43.0%，三季度回落至17.9%，四季度截至11月25日回升至26.2%。案件数量仍保持高位，年内走势表现为上半年较快增长、三季度放缓、四季度再度回升。季度增速变化与不同原告、律所的阶段性立案节奏相互叠加。";
+var quarterText="一、二季度同比增幅分别为38.1%和43.0%，三季度回落至17.9%，四季度截至11月25日回升至26.2%。全年同比增长延续，但不同季度的增长速度并不一致；三季度增幅收窄没有改变案件量高于去年同期的趋势。";
 var regionText="宾州西区今年多个季度持续出现案件；纽约南区的案件则在第二季度明显集中，主要与Whitewood的批量立案相对应。";
 var brandScope="The Fashion Law五品牌203件样本；观察期及来源见下方说明。";
 var brandMonths="月均分母：2025全年12个月；2026年1—8月8个月。";
@@ -403,7 +403,7 @@ function printBrandAnalysis(){return Object.entries(SPECIFIED_COPY.brands).map(f
 function printAnalysis(key){var c=SPECIFIED_COPY[key];return c?'<article class="print-analysis"><p><b>'+esc(c.lead)+'</b></p>'+c.points.map(function(t){return '<p>'+esc(t)+'</p>'}).join('')+'</article>':'';}
 function v19Refine(){
  var activity=el('view-activity');if(activity&&!el('v19-quarter-analysis')){var block=document.createElement('div');block.id='v19-quarter-analysis';block.className='card panel section';block.innerHTML='<h3>'+esc(SPECIFIED_COPY.quarters.lead)+'</h3>'+SPECIFIED_COPY.quarters.points.map(function(t){return '<p>'+esc(t)+'</p>'}).join('');activity.querySelector('.section-title').after(block)}
- var scope=el('v16-firm-scope');if(scope)scope.textContent="2026年1月1日至11月25日共2,969件，GBC与Keith合计1,579件，占53.2%。优先沉淀两家律所的取证习惯、送达安排及公司实际谈判记录，有助于提高重复案件的处理效率。两家合计同比净增139件，其余律所及未标注记录净增557件，增长来源比当前案件存量更为分散。";
+ var scope=el('v16-firm-scope');if(scope)scope.textContent="2026年1月1日至11月25日共2,969件。GBC代理1,054件、占35.5%；Keith代理525件、占17.7%；两家合计1,579件、占53.2%。两家合计同比净增139件，其余律所及未标注记录净增557件，新增案件来源比当前存量更分散。";
  var rights=el('v16-rights-denom');if(rights)rights.textContent="2026年同期2,969件为占比分母；近七成记录未明确标注权利类型。";
  document.querySelectorAll('#view-overview .narrative,#view-overview .print-analysis').forEach(function(n){if(n.textContent.includes('批量诉讼持续扩张'))n.remove()});
  var cards=document.querySelectorAll('#view-overview .kpi');if(cards[2]){cards[2].querySelector('label').textContent='前两大律所占比';cards[2].querySelector('strong').textContent='53.2%';cards[2].querySelector('small').textContent='GBC与Keith合计1,579件'}
@@ -1044,7 +1044,7 @@ init=function(){preFormalInit();
  document.querySelector('.data-transition').textContent='上方为联邦法院记录，下方为麦家星球公开收录；来源和时间范围不同，数字无需相互对齐。';
  document.querySelector('.hero .eyebrow').textContent='美国联邦诉讼 · Schedule A 趋势研究';document.querySelector('.hero h1').innerHTML="美国批量侵权诉讼<br><span class=\"gradient\">增长来源与原告活动变化</span>";document.querySelector('.hero p').textContent='以案件数量、版权风险与法院分布定位行业变化，结合裁判规则识别企业风险与应对窗口。';document.querySelector('.hero-meta').innerHTML='核心监测<strong>2025—2026</strong>历史观察 · 2022—2026<br>公开收录截至2026年11月25日<br>联邦法院记录截至2026年第二季度';
  document.querySelector('.brand small').textContent='行业风险监测';document.querySelector('.brand b').textContent='美国批量侵权诉讼观察';document.querySelector('.logo').textContent='诉';document.querySelector('.live').textContent='● 数据截至2026年11月25日';$('focus').textContent='专注阅读 ↗';
- const story=$('view-overview').querySelector('.story');story.innerHTML="<div class=\"eyebrow\">研究结论</div><ol class=\"risk-alerts\"><li><strong>总量高位延续，案件继续增长，头部律所维持高位，增量来源进一步分散：</strong>案件量在去年下半年抬高后今年维持高位，法院收紧大名单审查后，原告正通过缩减单案人数、拆分成多起小案继续施压。</li><li><strong>宾州与纽约贡献主要州外增量，地域变化与代理机构布局相联系：</strong>今年上半年版权纠纷同比大增近五成，成为最大增量来源；同时宾州西区、纽约南区快速起量，跨区应诉面明显扩大。</li><li><strong>先识别能阻断救济的争点，再判断补证能否解决程序缺口：</strong>多地法院开始严查单店实际交易、合规送达与被告合并依据，被告可依据具体事实提出异议，但前提是日常留证与快速核查到位。</li></ol>";
+ const story=$('view-overview').querySelector('.story');story.innerHTML="<div class=\"eyebrow\">研究结论</div><ol class=\"risk-alerts\">"+SPECIFIED_COPY.alerts.map(x=>'<li><strong>'+escapeHtml(x.lead)+'</strong><p>'+escapeHtml(x.body)+'</p></li>').join('')+'</ol>';
  concise($('history').parentElement.querySelector(':scope > .sub'),'去年收录量明显跃升，今年继续高于去年同期。',['增长已跨年度延续，近期处于较高的来案基数之上。']);
  const q=$('quarters').parentElement.querySelector('.narrative');q.querySelector('h3').textContent="去年下半年案件增加，今年延续增长";concise(q,'各季高于去年，但今年第三季度增速已明显放缓。',['去年下半年的跃升形成更高基数，今年第三季度更多表现为高位延续。']);
  concise($('geo').closest('.grid').querySelector('.narrative'),'伊利诺伊北区仍在增长，其他地区提速使其占比下降。',['中心仍稳固，但增长重心的外扩使诉讼分布更加分散。']);
