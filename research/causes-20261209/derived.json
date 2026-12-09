@@ -1,0 +1,722 @@
+{
+  "annual_full_available": {
+    "2022": 612,
+    "2023": 801,
+    "2024": 1319,
+    "2025": 2547,
+    "2026": 2969
+  },
+  "cohort": {
+    "2025_names": 559,
+    "2026_names": 762,
+    "new_labels": 529,
+    "new_cases": 1322,
+    "departed_labels": 326,
+    "departed_cases": 766,
+    "continuing_labels": 233,
+    "continuing_net": 140
+  },
+  "new_top": [
+    [
+      "Netflix, Inc. et al",
+      51
+    ],
+    [
+      "NBCUniversal Media, LLC",
+      46
+    ],
+    [
+      "NextClimb Investments, LLC",
+      24
+    ],
+    [
+      "--",
+      21
+    ],
+    [
+      "Zhang Zhenbiao",
+      20
+    ],
+    [
+      "Stussy, Inc.",
+      19
+    ],
+    [
+      "Symmetrix Studios LLC",
+      16
+    ],
+    [
+      "Yoeu Inc",
+      15
+    ],
+    [
+      "Wang",
+      14
+    ],
+    [
+      "Kia Corporation",
+      13
+    ],
+    [
+      "Nanjing Xingshanliang E-Commerce Co., Ltd.",
+      13
+    ],
+    [
+      "ALO, LLC",
+      13
+    ],
+    [
+      "Liu",
+      13
+    ],
+    [
+      "COSLOVE INC.",
+      12
+    ],
+    [
+      "Juanren Wu",
+      12
+    ]
+  ],
+  "continuing_top": [
+    [
+      "Toyota Motor Sales, U.S.A., Inc.",
+      19,
+      70
+    ],
+    [
+      "Hyundai Motor Company et al",
+      3,
+      54
+    ],
+    [
+      "Nissan North America, Inc.",
+      1,
+      51
+    ],
+    [
+      "Robert Bosch Gmbh and Robert Bosch LLC",
+      1,
+      51
+    ],
+    [
+      "Levi Strauss & Co.",
+      1,
+      47
+    ],
+    [
+      "FCA US LLC",
+      47,
+      84
+    ],
+    [
+      "Chrome Hearts LLC",
+      11,
+      43
+    ],
+    [
+      "Christian Dior Couture SA",
+      15,
+      45
+    ],
+    [
+      "Deckers Outdoor Corporation, et al",
+      9,
+      32
+    ],
+    [
+      "MANCHESTER UNITED FOOTBALL CLUB LIMITED",
+      5,
+      25
+    ],
+    [
+      "Mattel, Inc.",
+      14,
+      34
+    ],
+    [
+      "Yiwu Baimei Electronic Commerce Co., Ltd.",
+      4,
+      24
+    ],
+    [
+      "Societe Pour L'OEUVRE et La Memoire D'ANTOINE De Saint Exupery - Succession De Saint EXUPERY-D'AGAY",
+      2,
+      17
+    ],
+    [
+      "Albion Brand Foundry LTD",
+      16,
+      31
+    ],
+    [
+      "Chen",
+      1,
+      16
+    ]
+  ],
+  "firms": {
+    "GBC": {
+      "2025": {
+        "total": 911,
+        "states": {
+          "IL": 883,
+          "PA": 1,
+          "GA": 2,
+          "FL": 25
+        },
+        "plaintiffs": 76,
+        "top": [
+          [
+            "Universal City Studios LLC",
+            70
+          ],
+          [
+            "DreamWorks Animation LLC",
+            54
+          ],
+          [
+            "FCA US LLC",
+            47
+          ],
+          [
+            "Merch Traffic, LLC",
+            41
+          ],
+          [
+            "Sony Interactive Entertainment LLC",
+            40
+          ],
+          [
+            "General Motors LLC",
+            35
+          ],
+          [
+            "Dyson Technology Limited",
+            33
+          ]
+        ]
+      },
+      "2026": {
+        "total": 1054,
+        "states": {
+          "IL": 1045,
+          "NY": 6,
+          "FL": 1,
+          "MO": 1,
+          "GA": 1
+        },
+        "plaintiffs": 66,
+        "top": [
+          [
+            "FCA US LLC",
+            84
+          ],
+          [
+            "Toyota Motor Sales, U.S.A., Inc.",
+            70
+          ],
+          [
+            "Hyundai Motor Company et al",
+            52
+          ],
+          [
+            "Nissan North America, Inc.",
+            51
+          ],
+          [
+            "Netflix, Inc. et al",
+            51
+          ],
+          [
+            "Levi Strauss & Co.",
+            47
+          ],
+          [
+            "General Motors LLC",
+            47
+          ]
+        ]
+      }
+    },
+    "Keith": {
+      "2025": {
+        "total": 529,
+        "states": {
+          "IL": 522,
+          "PA": 3,
+          "TX": 2,
+          "FL": 1,
+          "IN": 1
+        },
+        "plaintiffs": 206,
+        "top": [
+          [
+            "Anna Melis",
+            21
+          ],
+          [
+            "Elizabeth's Studio LLC",
+            17
+          ],
+          [
+            "TV Tokyo Corporation",
+            17
+          ],
+          [
+            "Jantz & Jantz GbR d/b/a Anita's & Bella's Art/Artwork",
+            17
+          ],
+          [
+            "Lisa Audit",
+            12
+          ],
+          [
+            "Anagram International, LLC",
+            12
+          ],
+          [
+            "GJL Holding Company LLC",
+            12
+          ]
+        ]
+      },
+      "2026": {
+        "total": 525,
+        "states": {
+          "IL": 381,
+          "PA": 142,
+          "IN": 1,
+          "FL": 1
+        },
+        "plaintiffs": 282,
+        "top": [
+          [
+            "Maria Hayden",
+            11
+          ],
+          [
+            "Viktoriia Lazareva",
+            8
+          ],
+          [
+            "Winnie Rosaline Kan",
+            8
+          ],
+          [
+            "Grazyna Maniecka",
+            7
+          ],
+          [
+            "Olga Zikova",
+            6
+          ],
+          [
+            "Mark Missman",
+            6
+          ],
+          [
+            "Ivaylo Nikolaev Nikolov",
+            6
+          ]
+        ]
+      }
+    },
+    "Whitewood": {
+      "2025": {
+        "total": 9,
+        "states": {
+          "PA": 1,
+          "IL": 8
+        },
+        "plaintiffs": 5,
+        "top": [
+          [
+            "Dongguan Fangde Network Technology Co., Ltd.",
+            4
+          ],
+          [
+            "Ren et al",
+            2
+          ],
+          [
+            "SCI SPARK LLC",
+            1
+          ],
+          [
+            "Chuansheng Li",
+            1
+          ],
+          [
+            "Victoria Yanushevskaya",
+            1
+          ]
+        ]
+      },
+      "2026": {
+        "total": 99,
+        "states": {
+          "PA": 35,
+          "NY": 63,
+          "GA": 1
+        },
+        "plaintiffs": 36,
+        "top": [
+          [
+            "TV Tokyo Corporation",
+            17
+          ],
+          [
+            "National Association for Stock Car Auto Racing, LLC",
+            9
+          ],
+          [
+            "Milwaukee Electric Tool Corporation",
+            9
+          ],
+          [
+            "Sattvica S.A.",
+            4
+          ],
+          [
+            "Robert Bosch Gmbh and Robert Bosch LLC",
+            4
+          ],
+          [
+            "MERCIS B.V.",
+            4
+          ],
+          [
+            "THOSE CHARACTERS FROM CLEVELAND",
+            4
+          ]
+        ]
+      }
+    }
+  },
+  "regions": {
+    "PA": {
+      "top": [
+        [
+          [
+            "TV Tokyo Corporation",
+            "Whitewood"
+          ],
+          8
+        ],
+        [
+          [
+            "Viktoriia Lazareva",
+            "Keith"
+          ],
+          8
+        ],
+        [
+          [
+            "Lisa Audit",
+            "Ference"
+          ],
+          4
+        ],
+        [
+          [
+            "Sattvica S.A.",
+            "Whitewood"
+          ],
+          3
+        ],
+        [
+          [
+            "KTM AG",
+            "Whitewood"
+          ],
+          3
+        ],
+        [
+          [
+            "Michal Bednarek",
+            "Keith"
+          ],
+          3
+        ],
+        [
+          [
+            "The Saturday Evening Post Society Inc.",
+            "Keith"
+          ],
+          3
+        ],
+        [
+          [
+            "Sandra Hutter",
+            "Keith"
+          ],
+          3
+        ],
+        [
+          [
+            "Lisa Audit",
+            "Keith"
+          ],
+          3
+        ],
+        [
+          [
+            "George Haward Nixon Jr.",
+            "Keith"
+          ],
+          3
+        ],
+        [
+          [
+            "CJB Global Imports, Inc.",
+            "Whitewood"
+          ],
+          2
+        ],
+        [
+          [
+            "MV Innovations Inc.",
+            "Flener"
+          ],
+          2
+        ]
+      ],
+      "examples": [
+        {
+          "date": "2026-11-24",
+          "plaintiff": "John Doe Company",
+          "firm": "--",
+          "case": "2026-cv-02523",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-02523/"
+        },
+        {
+          "date": "2026-11-23",
+          "plaintiff": "Maraney",
+          "firm": "Flener",
+          "case": "2026-cv-00571",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-00571/"
+        },
+        {
+          "date": "2026-11-19",
+          "plaintiff": "Sattvica S.A.",
+          "firm": "Whitewood",
+          "case": "2026-cv-02498",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-02498/"
+        },
+        {
+          "date": "2026-11-19",
+          "plaintiff": "TV Tokyo Corporation",
+          "firm": "Whitewood",
+          "case": "2026-cv-02497",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-02497/"
+        }
+      ]
+    },
+    "NY": {
+      "top": [
+        [
+          [
+            "National Association for Stock Car Auto Racing, LLC",
+            "Whitewood"
+          ],
+          9
+        ],
+        [
+          [
+            "Milwaukee Electric Tool Corporation",
+            "Whitewood"
+          ],
+          8
+        ],
+        [
+          [
+            "TV Tokyo Corporation",
+            "Whitewood"
+          ],
+          8
+        ],
+        [
+          [
+            "Homieshop Properties, L.L.C.",
+            "BOIES"
+          ],
+          4
+        ],
+        [
+          [
+            "Robert Bosch Gmbh and Robert Bosch LLC",
+            "Whitewood"
+          ],
+          4
+        ],
+        [
+          [
+            "Roblox Corporation",
+            "BOIES"
+          ],
+          4
+        ],
+        [
+          [
+            "Bulgari, S.p.A.",
+            "GBC"
+          ],
+          4
+        ],
+        [
+          [
+            "THOSE CHARACTERS FROM CLEVELAND",
+            "Whitewood"
+          ],
+          4
+        ],
+        [
+          [
+            "Toho Co., Ltd.",
+            "Whitewood"
+          ],
+          4
+        ],
+        [
+          [
+            "HMS Holdings, LLC",
+            "Whitewood"
+          ],
+          3
+        ],
+        [
+          [
+            "MERCIS B.V.",
+            "Whitewood"
+          ],
+          3
+        ],
+        [
+          [
+            "Kyle Auga",
+            "Whitewood"
+          ],
+          2
+        ]
+      ],
+      "examples": [
+        {
+          "date": "2026-11-24",
+          "plaintiff": "Liu",
+          "firm": "West Atlantic",
+          "case": "2026-cv-10339",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-10339/"
+        },
+        {
+          "date": "2026-11-18",
+          "plaintiff": "Kyle Auga",
+          "firm": "Whitewood",
+          "case": "2026-cv-10120",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-10120/"
+        },
+        {
+          "date": "2026-11-17",
+          "plaintiff": "National Association for Stock Car Auto Racing, LLC",
+          "firm": "Whitewood",
+          "case": "2026-cv-10073",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-10073/"
+        },
+        {
+          "date": "2026-11-02",
+          "plaintiff": "Homieshop Properties, L.L.C.",
+          "firm": "BOIES",
+          "case": "2026-cv-09588",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-09588/"
+        }
+      ]
+    }
+  },
+  "selected_existing_gbc": {
+    "Toyota Motor Sales, U.S.A., Inc.": {
+      "2025": 19,
+      "2026": 70
+    },
+    "FCA US LLC": {
+      "2025": 47,
+      "2026": 84
+    },
+    "Nissan North America, Inc.": {
+      "2025": 1,
+      "2026": 51
+    },
+    "Levi Strauss & Co.": {
+      "2025": 1,
+      "2026": 47
+    }
+  },
+  "regional_timing": {
+    "PA_Keith": {
+      "first_date": "2026-01-12",
+      "months": {
+        "01": 6,
+        "02": 14,
+        "03": 8,
+        "04": 6,
+        "05": 16,
+        "06": 15,
+        "07": 10,
+        "08": 14,
+        "09": 25,
+        "10": 20,
+        "11": 8
+      },
+      "first_half": 65
+    },
+    "NY_Whitewood": {
+      "first_date": "2026-03-06",
+      "months": {
+        "03": 11,
+        "04": 11,
+        "05": 22,
+        "06": 6,
+        "07": 4,
+        "08": 2,
+        "09": 2,
+        "10": 3,
+        "11": 2
+      },
+      "first_half": 50
+    },
+    "PA_Whitewood": {
+      "first_date": "2026-02-06",
+      "months": {
+        "02": 4,
+        "03": 3,
+        "04": 2,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 4,
+        "11": 8
+      },
+      "first_half": 16
+    }
+  },
+  "keith_cross_region_name_overlap": {
+    "labels": 17,
+    "PA_2026_cases": 22,
+    "note": "Name matching is not proof of same defendants or transferred cases."
+  },
+  "severance_check": {
+    "original_case": "2026-cv-00497",
+    "new_case": "2026-cv-06139",
+    "original_found": true,
+    "new_found": false
+  },
+  "method": {
+    "key": "court + case",
+    "comparison": "2025/2026 Jan 1-Nov 25",
+    "name_matching": "lowercase; remove punctuation and whitespace only; no entity resolution",
+    "excluded_from_conclusions": "new/departed normalized-name counts are diagnostic only; aliases, jointly named plaintiffs, abbreviations and blanks are unresolved",
+    "firm_labels": "source-attributed firm label; not a complete list of all co-counsel",
+    "annual": "2022-2025 entire available calendar year; 2026 through Nov25; public-list counts, not a national census"
+  }
+}
