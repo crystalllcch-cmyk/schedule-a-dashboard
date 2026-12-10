@@ -1,0 +1,2135 @@
+{
+  "None": {
+    "totals": [
+      2273,
+      2969
+    ],
+    "net": 696,
+    "firm": {
+      "positive": [
+        [
+          "GBC",
+          911,
+          1054,
+          143
+        ],
+        [
+          "--",
+          7,
+          142,
+          135
+        ],
+        [
+          "Whitewood",
+          9,
+          99,
+          90
+        ],
+        [
+          "TME",
+          89,
+          172,
+          83
+        ],
+        [
+          "Yunting Law",
+          0,
+          52,
+          52
+        ],
+        [
+          "Palmer",
+          52,
+          95,
+          43
+        ],
+        [
+          "YoungZeal",
+          0,
+          39,
+          39
+        ],
+        [
+          "Clovian",
+          0,
+          39,
+          39
+        ],
+        [
+          "Ford Banister",
+          9,
+          46,
+          37
+        ],
+        [
+          "KossofIPR",
+          35,
+          66,
+          31
+        ],
+        [
+          "Alioth Law",
+          11,
+          38,
+          27
+        ],
+        [
+          "Aronberg Goldgehn",
+          13,
+          38,
+          25
+        ]
+      ],
+      "negative": [
+        [
+          "Bayramoglu",
+          44,
+          25,
+          -19
+        ],
+        [
+          "SMG",
+          34,
+          14,
+          -20
+        ],
+        [
+          "Concord & Sage",
+          29,
+          3,
+          -26
+        ],
+        [
+          "NIXON PEABODY",
+          39,
+          0,
+          -39
+        ],
+        [
+          "David Gulbransen",
+          63,
+          22,
+          -41
+        ]
+      ]
+    },
+    "state": {
+      "positive": [
+        [
+          "IL",
+          2044,
+          2344,
+          300
+        ],
+        [
+          "PA",
+          8,
+          260,
+          252
+        ],
+        [
+          "NY",
+          5,
+          112,
+          107
+        ],
+        [
+          "TX",
+          11,
+          40,
+          29
+        ],
+        [
+          "IN",
+          4,
+          25,
+          21
+        ],
+        [
+          "MO",
+          0,
+          4,
+          4
+        ],
+        [
+          "VA",
+          1,
+          5,
+          4
+        ],
+        [
+          "WI",
+          0,
+          1,
+          1
+        ],
+        [
+          "未知",
+          0,
+          1,
+          1
+        ],
+        [
+          "OR",
+          0,
+          1,
+          1
+        ],
+        [
+          "CO",
+          0,
+          1,
+          1
+        ],
+        [
+          "MA",
+          0,
+          1,
+          1
+        ]
+      ],
+      "negative": [
+        [
+          "GA",
+          5,
+          4,
+          -1
+        ],
+        [
+          "WA",
+          1,
+          0,
+          -1
+        ],
+        [
+          "KS",
+          1,
+          0,
+          -1
+        ],
+        [
+          "NJ",
+          3,
+          1,
+          -2
+        ],
+        [
+          "FL",
+          188,
+          166,
+          -22
+        ]
+      ]
+    },
+    "plaintiff": {
+      "positive": [
+        [
+          "Toyota Motor Sales, U.S.A., Inc.",
+          19,
+          70,
+          51
+        ],
+        [
+          "Hyundai Motor Company et al",
+          3,
+          54,
+          51
+        ],
+        [
+          "Netflix, Inc. et al",
+          0,
+          51,
+          51
+        ],
+        [
+          "Nissan North America, Inc.",
+          1,
+          51,
+          50
+        ],
+        [
+          "Robert Bosch Gmbh and Robert Bosch LLC",
+          1,
+          51,
+          50
+        ],
+        [
+          "NBCUniversal Media, LLC",
+          0,
+          46,
+          46
+        ],
+        [
+          "Levi Strauss & Co.",
+          1,
+          47,
+          46
+        ],
+        [
+          "FCA US LLC",
+          47,
+          84,
+          37
+        ],
+        [
+          "Chrome Hearts LLC",
+          11,
+          43,
+          32
+        ],
+        [
+          "Christian Dior Couture SA",
+          15,
+          45,
+          30
+        ],
+        [
+          "NextClimb Investments, LLC",
+          0,
+          24,
+          24
+        ],
+        [
+          "Deckers Outdoor Corporation, et al",
+          9,
+          32,
+          23
+        ]
+      ],
+      "negative": [
+        [
+          "BlushCrunch Studio LLC",
+          27,
+          2,
+          -25
+        ],
+        [
+          "Collegiate Licensing Company, LLC",
+          30,
+          0,
+          -30
+        ],
+        [
+          "Merch Traffic, LLC",
+          46,
+          7,
+          -39
+        ],
+        [
+          "DreamWorks Animation LLC",
+          55,
+          0,
+          -55
+        ],
+        [
+          "Universal City Studios LLC",
+          70,
+          3,
+          -67
+        ]
+      ]
+    }
+  },
+  "1": {
+    "totals": [
+      528,
+      729
+    ],
+    "net": 201,
+    "firm": {
+      "positive": [
+        [
+          "Keith",
+          126,
+          203,
+          77
+        ],
+        [
+          "GBC",
+          238,
+          258,
+          20
+        ],
+        [
+          "Whitewood",
+          0,
+          19,
+          19
+        ],
+        [
+          "Clovian",
+          0,
+          19,
+          19
+        ],
+        [
+          "Ference",
+          0,
+          15,
+          15
+        ],
+        [
+          "Palmer",
+          1,
+          16,
+          15
+        ],
+        [
+          "Yunting Law",
+          0,
+          14,
+          14
+        ],
+        [
+          "--",
+          0,
+          9,
+          9
+        ],
+        [
+          "Aronberg Goldgehn",
+          3,
+          10,
+          7
+        ],
+        [
+          "KossofIPR",
+          0,
+          7,
+          7
+        ],
+        [
+          "YoungZeal",
+          0,
+          7,
+          7
+        ],
+        [
+          "Ford Banister",
+          0,
+          7,
+          7
+        ]
+      ],
+      "negative": [
+        [
+          "NIXON PEABODY",
+          4,
+          0,
+          -4
+        ],
+        [
+          "Flener",
+          8,
+          2,
+          -6
+        ],
+        [
+          "SMG",
+          9,
+          3,
+          -6
+        ],
+        [
+          "BOIES",
+          18,
+          6,
+          -12
+        ],
+        [
+          "HSP",
+          62,
+          36,
+          -26
+        ]
+      ]
+    },
+    "state": {
+      "positive": [
+        [
+          "IL",
+          491,
+          604,
+          113
+        ],
+        [
+          "PA",
+          0,
+          58,
+          58
+        ],
+        [
+          "NY",
+          0,
+          15,
+          15
+        ],
+        [
+          "TX",
+          0,
+          11,
+          11
+        ],
+        [
+          "IN",
+          0,
+          7,
+          7
+        ],
+        [
+          "GA",
+          0,
+          3,
+          3
+        ],
+        [
+          "MO",
+          0,
+          1,
+          1
+        ],
+        [
+          "FL",
+          37,
+          30,
+          -7
+        ]
+      ],
+      "negative": [
+        [
+          "TX",
+          0,
+          11,
+          11
+        ],
+        [
+          "IN",
+          0,
+          7,
+          7
+        ],
+        [
+          "GA",
+          0,
+          3,
+          3
+        ],
+        [
+          "MO",
+          0,
+          1,
+          1
+        ],
+        [
+          "FL",
+          37,
+          30,
+          -7
+        ]
+      ]
+    },
+    "plaintiff": {
+      "positive": [
+        [
+          "Levi Strauss & Co.",
+          0,
+          35,
+          35
+        ],
+        [
+          "NBCUniversal Media, LLC",
+          0,
+          34,
+          34
+        ],
+        [
+          "Robert Bosch Gmbh and Robert Bosch LLC",
+          0,
+          24,
+          24
+        ],
+        [
+          "FCA US LLC",
+          4,
+          25,
+          21
+        ],
+        [
+          "Deckers Outdoor Corporation, et al",
+          2,
+          22,
+          20
+        ],
+        [
+          "Nissan North America, Inc.",
+          0,
+          12,
+          12
+        ],
+        [
+          "Hyundai Motor Company et al",
+          0,
+          12,
+          12
+        ],
+        [
+          "Bridlington Bud LTD",
+          0,
+          10,
+          10
+        ],
+        [
+          "Maria Hayden",
+          0,
+          9,
+          9
+        ],
+        [
+          "Lisa Audit",
+          0,
+          8,
+          8
+        ],
+        [
+          "ShinStar LLC",
+          0,
+          7,
+          7
+        ],
+        [
+          "Chrome Hearts LLC",
+          2,
+          9,
+          7
+        ]
+      ],
+      "negative": [
+        [
+          "Anna Melis",
+          12,
+          0,
+          -12
+        ],
+        [
+          "Nike, Inc.",
+          14,
+          1,
+          -13
+        ],
+        [
+          "Sony Interactive Entertainment LLC",
+          14,
+          0,
+          -14
+        ],
+        [
+          "TV Tokyo Corporation",
+          15,
+          1,
+          -14
+        ],
+        [
+          "Merch Traffic, LLC",
+          20,
+          1,
+          -19
+        ]
+      ]
+    }
+  },
+  "2": {
+    "totals": [
+      575,
+      822
+    ],
+    "net": 247,
+    "firm": {
+      "positive": [
+        [
+          "--",
+          0,
+          65,
+          65
+        ],
+        [
+          "Whitewood",
+          0,
+          48,
+          48
+        ],
+        [
+          "Keith",
+          140,
+          172,
+          32
+        ],
+        [
+          "Yunting Law",
+          0,
+          22,
+          22
+        ],
+        [
+          "Clovian",
+          0,
+          19,
+          19
+        ],
+        [
+          "Ford Banister",
+          0,
+          18,
+          18
+        ],
+        [
+          "TME",
+          22,
+          40,
+          18
+        ],
+        [
+          "Hyacinth",
+          0,
+          15,
+          15
+        ],
+        [
+          "Alioth Law",
+          0,
+          13,
+          13
+        ],
+        [
+          "Brickell IP",
+          2,
+          12,
+          10
+        ],
+        [
+          "YoungZeal",
+          0,
+          10,
+          10
+        ],
+        [
+          "KossofIPR",
+          10,
+          19,
+          9
+        ]
+      ],
+      "negative": [
+        [
+          "Concord & Sage",
+          6,
+          0,
+          -6
+        ],
+        [
+          "Bayramoglu",
+          20,
+          7,
+          -13
+        ],
+        [
+          "David Gulbransen",
+          21,
+          6,
+          -15
+        ],
+        [
+          "NIXON PEABODY",
+          20,
+          0,
+          -20
+        ],
+        [
+          "GBC",
+          234,
+          211,
+          -23
+        ]
+      ]
+    },
+    "state": {
+      "positive": [
+        [
+          "IL",
+          523,
+          644,
+          121
+        ],
+        [
+          "NY",
+          0,
+          63,
+          63
+        ],
+        [
+          "PA",
+          0,
+          51,
+          51
+        ],
+        [
+          "TX",
+          2,
+          12,
+          10
+        ],
+        [
+          "IN",
+          1,
+          6,
+          5
+        ],
+        [
+          "MO",
+          0,
+          1,
+          1
+        ],
+        [
+          "CA",
+          0,
+          1,
+          1
+        ],
+        [
+          "CO",
+          0,
+          1,
+          1
+        ],
+        [
+          "NJ",
+          1,
+          1,
+          0
+        ],
+        [
+          "GA",
+          2,
+          1,
+          -1
+        ],
+        [
+          "KS",
+          1,
+          0,
+          -1
+        ],
+        [
+          "FL",
+          45,
+          41,
+          -4
+        ]
+      ],
+      "negative": [
+        [
+          "CO",
+          0,
+          1,
+          1
+        ],
+        [
+          "NJ",
+          1,
+          1,
+          0
+        ],
+        [
+          "GA",
+          2,
+          1,
+          -1
+        ],
+        [
+          "KS",
+          1,
+          0,
+          -1
+        ],
+        [
+          "FL",
+          45,
+          41,
+          -4
+        ]
+      ]
+    },
+    "plaintiff": {
+      "positive": [
+        [
+          "Robert Bosch Gmbh and Robert Bosch LLC",
+          1,
+          26,
+          25
+        ],
+        [
+          "Netflix, Inc. et al",
+          0,
+          24,
+          24
+        ],
+        [
+          "Hyundai Motor Company et al",
+          0,
+          20,
+          20
+        ],
+        [
+          "Mattel, Inc.",
+          1,
+          19,
+          18
+        ],
+        [
+          "Glitch Productions PTY LTD",
+          1,
+          14,
+          13
+        ],
+        [
+          "Zhang Zhenbiao",
+          0,
+          12,
+          12
+        ],
+        [
+          "Volkswagen Group of America, Inc.",
+          3,
+          14,
+          11
+        ],
+        [
+          "NextClimb Investments, LLC",
+          0,
+          10,
+          10
+        ],
+        [
+          "Yiwu Baimei Electronic Commerce Co., Ltd.",
+          0,
+          9,
+          9
+        ],
+        [
+          "Chunhua Li",
+          0,
+          8,
+          8
+        ],
+        [
+          "Wang",
+          0,
+          8,
+          8
+        ],
+        [
+          "Viktoriia Lazareva",
+          0,
+          7,
+          7
+        ]
+      ],
+      "negative": [
+        [
+          "Hong Kong Leyuzhen Technology Co., LTD",
+          17,
+          6,
+          -11
+        ],
+        [
+          "DreamWorks Animation LLC",
+          12,
+          0,
+          -12
+        ],
+        [
+          "Nike, Inc.",
+          15,
+          1,
+          -14
+        ],
+        [
+          "Collegiate Licensing Company, LLC",
+          14,
+          0,
+          -14
+        ],
+        [
+          "Universal City Studios LLC",
+          40,
+          0,
+          -40
+        ]
+      ]
+    }
+  },
+  "3": {
+    "totals": [
+      708,
+      835
+    ],
+    "net": 127,
+    "firm": {
+      "positive": [
+        [
+          "GBC",
+          274,
+          336,
+          62
+        ],
+        [
+          "--",
+          6,
+          59,
+          53
+        ],
+        [
+          "TME",
+          37,
+          66,
+          29
+        ],
+        [
+          "YoungZeal",
+          0,
+          22,
+          22
+        ],
+        [
+          "Yunting Law",
+          0,
+          16,
+          16
+        ],
+        [
+          "SCIP",
+          2,
+          17,
+          15
+        ],
+        [
+          "YK Law",
+          4,
+          17,
+          13
+        ],
+        [
+          "KossofIPR",
+          18,
+          29,
+          11
+        ],
+        [
+          "Palmer",
+          32,
+          41,
+          9
+        ],
+        [
+          "Aronberg Goldgehn",
+          1,
+          8,
+          7
+        ],
+        [
+          "Whitewood",
+          8,
+          15,
+          7
+        ],
+        [
+          "Stratum Law LLC",
+          0,
+          7,
+          7
+        ]
+      ],
+      "negative": [
+        [
+          "NIXON PEABODY",
+          10,
+          0,
+          -10
+        ],
+        [
+          "David Gulbransen",
+          25,
+          8,
+          -17
+        ],
+        [
+          "Concord & Sage",
+          20,
+          1,
+          -19
+        ],
+        [
+          "Keith",
+          119,
+          83,
+          -36
+        ],
+        [
+          "HSP",
+          52,
+          4,
+          -48
+        ]
+      ]
+    },
+    "state": {
+      "positive": [
+        [
+          "PA",
+          3,
+          96,
+          93
+        ],
+        [
+          "IL",
+          615,
+          636,
+          21
+        ],
+        [
+          "NY",
+          4,
+          22,
+          18
+        ],
+        [
+          "TX",
+          6,
+          12,
+          6
+        ],
+        [
+          "IN",
+          3,
+          5,
+          2
+        ],
+        [
+          "MO",
+          0,
+          2,
+          2
+        ],
+        [
+          "VA",
+          0,
+          2,
+          2
+        ],
+        [
+          "OR",
+          0,
+          1,
+          1
+        ],
+        [
+          "WI",
+          0,
+          1,
+          1
+        ],
+        [
+          "CA",
+          2,
+          1,
+          -1
+        ],
+        [
+          "GA",
+          2,
+          0,
+          -2
+        ],
+        [
+          "NJ",
+          2,
+          0,
+          -2
+        ]
+      ],
+      "negative": [
+        [
+          "WI",
+          0,
+          1,
+          1
+        ],
+        [
+          "CA",
+          2,
+          1,
+          -1
+        ],
+        [
+          "GA",
+          2,
+          0,
+          -2
+        ],
+        [
+          "NJ",
+          2,
+          0,
+          -2
+        ],
+        [
+          "FL",
+          71,
+          57,
+          -14
+        ]
+      ]
+    },
+    "plaintiff": {
+      "positive": [
+        [
+          "Toyota Motor Sales, U.S.A., Inc.",
+          6,
+          36,
+          30
+        ],
+        [
+          "Chrome Hearts LLC",
+          2,
+          21,
+          19
+        ],
+        [
+          "General Motors LLC",
+          8,
+          26,
+          18
+        ],
+        [
+          "Christian Dior Couture SA",
+          5,
+          21,
+          16
+        ],
+        [
+          "Netflix, Inc. et al",
+          0,
+          16,
+          16
+        ],
+        [
+          "Nanjing Xingshanliang E-Commerce Co., Ltd.",
+          0,
+          13,
+          13
+        ],
+        [
+          "Nissan North America, Inc.",
+          0,
+          13,
+          13
+        ],
+        [
+          "--",
+          0,
+          12,
+          12
+        ],
+        [
+          "Kia Corporation",
+          0,
+          12,
+          12
+        ],
+        [
+          "Sony Interactive Entertainment LLC",
+          2,
+          13,
+          11
+        ],
+        [
+          "NextClimb Investments, LLC",
+          0,
+          10,
+          10
+        ],
+        [
+          "COSLOVE INC.",
+          0,
+          10,
+          10
+        ]
+      ],
+      "negative": [
+        [
+          "Merch Traffic, LLC",
+          18,
+          1,
+          -17
+        ],
+        [
+          "BlushCrunch Studio LLC",
+          25,
+          2,
+          -23
+        ],
+        [
+          "Milwaukee Electric Tool Corporation",
+          24,
+          1,
+          -23
+        ],
+        [
+          "Universal City Studios LLC",
+          25,
+          2,
+          -23
+        ],
+        [
+          "DreamWorks Animation LLC",
+          43,
+          0,
+          -43
+        ]
+      ]
+    }
+  },
+  "4": {
+    "totals": [
+      462,
+      583
+    ],
+    "net": 121,
+    "firm": {
+      "positive": [
+        [
+          "GBC",
+          165,
+          249,
+          84
+        ],
+        [
+          "HSP",
+          6,
+          65,
+          59
+        ],
+        [
+          "TME",
+          4,
+          38,
+          34
+        ],
+        [
+          "Whitewood",
+          1,
+          17,
+          16
+        ],
+        [
+          "Palmer",
+          18,
+          33,
+          15
+        ],
+        [
+          "Pierson",
+          0,
+          13,
+          13
+        ],
+        [
+          "Ford Banister",
+          3,
+          14,
+          11
+        ],
+        [
+          "Alioth Law",
+          6,
+          16,
+          10
+        ],
+        [
+          "--",
+          1,
+          9,
+          8
+        ],
+        [
+          "KossofIPR",
+          7,
+          11,
+          4
+        ],
+        [
+          "West Atlantic",
+          1,
+          5,
+          4
+        ],
+        [
+          "Aronberg Goldgehn",
+          2,
+          5,
+          3
+        ]
+      ],
+      "negative": [
+        [
+          "Flener",
+          16,
+          8,
+          -8
+        ],
+        [
+          "Bayramoglu",
+          8,
+          0,
+          -8
+        ],
+        [
+          "David Gulbransen",
+          11,
+          2,
+          -9
+        ],
+        [
+          "SULLIVAN",
+          10,
+          0,
+          -10
+        ],
+        [
+          "Keith",
+          144,
+          67,
+          -77
+        ]
+      ]
+    },
+    "state": {
+      "positive": [
+        [
+          "PA",
+          5,
+          55,
+          50
+        ],
+        [
+          "IL",
+          415,
+          460,
+          45
+        ],
+        [
+          "NY",
+          1,
+          12,
+          11
+        ],
+        [
+          "IN",
+          0,
+          7,
+          7
+        ],
+        [
+          "FL",
+          35,
+          38,
+          3
+        ],
+        [
+          "VA",
+          1,
+          3,
+          2
+        ],
+        [
+          "TX",
+          3,
+          5,
+          2
+        ],
+        [
+          "未知",
+          0,
+          1,
+          1
+        ],
+        [
+          "MA",
+          0,
+          1,
+          1
+        ],
+        [
+          "NE",
+          0,
+          1,
+          1
+        ],
+        [
+          "WA",
+          1,
+          0,
+          -1
+        ],
+        [
+          "GA",
+          1,
+          0,
+          -1
+        ]
+      ],
+      "negative": [
+        [
+          "未知",
+          0,
+          1,
+          1
+        ],
+        [
+          "MA",
+          0,
+          1,
+          1
+        ],
+        [
+          "NE",
+          0,
+          1,
+          1
+        ],
+        [
+          "WA",
+          1,
+          0,
+          -1
+        ],
+        [
+          "GA",
+          1,
+          0,
+          -1
+        ]
+      ]
+    },
+    "plaintiff": {
+      "positive": [
+        [
+          "Nissan North America, Inc.",
+          1,
+          19,
+          18
+        ],
+        [
+          "Societe Pour L'OEUVRE et La Memoire D'ANTOINE De Saint Exupery - Succession De Saint EXUPERY-D'AGAY",
+          0,
+          17,
+          17
+        ],
+        [
+          "Hyundai Motor Company et al",
+          0,
+          15,
+          15
+        ],
+        [
+          "Monster Energy Company",
+          0,
+          14,
+          14
+        ],
+        [
+          "Symmetrix Studios LLC",
+          0,
+          13,
+          13
+        ],
+        [
+          "H-D U.S.A., LLC",
+          1,
+          13,
+          12
+        ],
+        [
+          "Toyota Motor Sales, U.S.A., Inc.",
+          9,
+          21,
+          12
+        ],
+        [
+          "Milwaukee Electric Tool Corporation",
+          1,
+          12,
+          11
+        ],
+        [
+          "National Association for Stock Car Auto Racing, LLC",
+          1,
+          12,
+          11
+        ],
+        [
+          "Netflix, Inc. et al",
+          0,
+          11,
+          11
+        ],
+        [
+          "MANCHESTER UNITED FOOTBALL CLUB LIMITED",
+          3,
+          14,
+          11
+        ],
+        [
+          "Estate of Russell Jones",
+          0,
+          10,
+          10
+        ]
+      ],
+      "negative": [
+        [
+          "Wumei Lin",
+          6,
+          0,
+          -6
+        ],
+        [
+          "Lisa Audit",
+          6,
+          0,
+          -6
+        ],
+        [
+          "Kuiper Ventures LLC",
+          7,
+          0,
+          -7
+        ],
+        [
+          "Sony Interactive Entertainment LLC",
+          8,
+          0,
+          -8
+        ],
+        [
+          "ShinStar LLC",
+          29,
+          0,
+          -29
+        ]
+      ]
+    }
+  },
+  "PA_Keith": {
+    "recurrent_candidates": [
+      {
+        "name": "Lisa Audit",
+        "2025": [
+          {
+            "date": "2025-11-05",
+            "court": "ilnd",
+            "case": "2025-cv-13562",
+            "brand": "Lisa Audit 版权",
+            "plaintiff": "Lisa Audit",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-13562/"
+          },
+          {
+            "date": "2025-10-31",
+            "court": "ilnd",
+            "case": "2025-cv-01707",
+            "brand": "Lisa Audit 版权",
+            "plaintiff": "Lisa Audit",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-01707/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-07-13",
+            "court": "pawd",
+            "case": "2026-cv-01500",
+            "brand": "Lisa Audit 版权",
+            "plaintiff": "Lisa Audit",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-01500/"
+          },
+          {
+            "date": "2026-03-23",
+            "court": "pawd",
+            "case": "2026-cv-00476",
+            "brand": "Lisa Audit 版权",
+            "plaintiff": "Lisa Audit",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-00476/"
+          }
+        ]
+      },
+      {
+        "name": "Bug Art Limited",
+        "2025": [
+          {
+            "date": "2025-11-12",
+            "court": "ilnd",
+            "case": "2025-cv-13857",
+            "brand": "Bug Art Limited 版权画",
+            "plaintiff": "Bug Art Limited",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-13857/"
+          },
+          {
+            "date": "2025-11-03",
+            "court": "ilnd",
+            "case": "2025-cv-13433",
+            "brand": "Bug Art Limited 版权画",
+            "plaintiff": "Bug Art Limited",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-13433/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-09-15",
+            "court": "pawd",
+            "case": "2026-cv-01985",
+            "brand": "Bug Art Limited 版权画",
+            "plaintiff": "Bug Art Limited",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-01985/"
+          },
+          {
+            "date": "2026-06-10",
+            "court": "pawd",
+            "case": "2026-cv-01275",
+            "brand": "Bug Art Limited 版权画",
+            "plaintiff": "Bug Art Limited",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-01275/"
+          }
+        ]
+      },
+      {
+        "name": "Jonas Sebastian Jodicke",
+        "2025": [
+          {
+            "date": "2025-11-25",
+            "court": "ilnd",
+            "case": "2025-cv-14378",
+            "brand": "Jonas Sebastian Jodicke 版权画",
+            "plaintiff": "Jonas Sebastian Jodicke",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-14378/"
+          },
+          {
+            "date": "2025-03-03",
+            "court": "ilnd",
+            "case": "2025-cv-02229",
+            "brand": "Jonas Sebastian Jodicke 版权画",
+            "plaintiff": "Jonas Sebastian Jodicke",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-02229/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-09-10",
+            "court": "pawd",
+            "case": "2026-cv-01893",
+            "brand": "Jonas Sebastian Jodicke 版权画",
+            "plaintiff": "Jonas Sebastian Jodicke",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-01893/"
+          },
+          {
+            "date": "2026-02-05",
+            "court": "pawd",
+            "case": "2026-cv-00207",
+            "brand": "Jonas Sebastian Jodicke 版权画",
+            "plaintiff": "Jonas Sebastian Jodicke",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-00207/"
+          }
+        ]
+      },
+      {
+        "name": "Elizabeth's Studio LLC",
+        "2025": [
+          {
+            "date": "2025-11-06",
+            "court": "ilnd",
+            "case": "2025-cv-13599",
+            "brand": "Elizabeth's Studio 版权",
+            "plaintiff": "Elizabeth's Studio LLC",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-13599/"
+          },
+          {
+            "date": "2025-10-20",
+            "court": "pawd",
+            "case": "2025-cv-01633",
+            "brand": "Elizabeth's Studio 版权",
+            "plaintiff": "Elizabeth's Studio LLC",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2025-cv-01633/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-06-09",
+            "court": "pawd",
+            "case": "2026-cv-01259",
+            "brand": "Elizabeth's Studio 版权",
+            "plaintiff": "Elizabeth's Studio LLC",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-01259/"
+          },
+          {
+            "date": "2026-04-28",
+            "court": "pawd",
+            "case": "2026-cv-00711",
+            "brand": "Elizabeth's Studio 版权",
+            "plaintiff": "Elizabeth's Studio LLC",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-00711/"
+          }
+        ]
+      },
+      {
+        "name": "Art Ask Agency",
+        "2025": [
+          {
+            "date": "2025-06-03",
+            "court": "ilnd",
+            "case": "2025-cv-06165",
+            "brand": "ANNE STOKES 精灵独角兽",
+            "plaintiff": "Art Ask Agency",
+            "firm": "HSP",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-06165/"
+          },
+          {
+            "date": "2025-04-29",
+            "court": "ilnd",
+            "case": "2025-cv-04648",
+            "brand": "ANNE STOKES 精灵独角兽",
+            "plaintiff": "Art Ask Agency",
+            "firm": "HSP",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-04648/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-10-28",
+            "court": "pawd",
+            "case": "2026-cv-02345",
+            "brand": "ANNE STOKES 精灵独角兽",
+            "plaintiff": "Art Ask Agency",
+            "firm": "Keith",
+            "state": "PA",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/pawd-2-2026-cv-02345/"
+          }
+        ]
+      }
+    ],
+    "new_labels_top": [
+      [
+        "Viktoriia Lazareva",
+        8
+      ],
+      [
+        "Michal Bednarek",
+        3
+      ],
+      [
+        "The Saturday Evening Post Society Inc.",
+        3
+      ],
+      [
+        "Sandra Hutter",
+        3
+      ],
+      [
+        "George Haward Nixon Jr.",
+        3
+      ]
+    ]
+  },
+  "NY_Whitewood": {
+    "recurrent_candidates": [
+      {
+        "name": "National Association for Stock Car Auto Racing, LLC",
+        "2025": [
+          {
+            "date": "2025-11-13",
+            "court": "ilnd",
+            "case": "2025-cv-13976",
+            "brand": "NASCAR 赛车",
+            "plaintiff": "National Association for Stock Car Auto Racing, LLC",
+            "firm": "NIXON PEABODY",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-13976/"
+          },
+          {
+            "date": "2025-09-25",
+            "court": "ilnd",
+            "case": "2025-cv-11634",
+            "brand": "NASCAR 赛车",
+            "plaintiff": "National Association for Stock Car Auto Racing, LLC",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-11634/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-11-17",
+            "court": "nysd",
+            "case": "2026-cv-10073",
+            "brand": "NASCAR 赛车",
+            "plaintiff": "National Association for Stock Car Auto Racing, LLC",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-10073/"
+          },
+          {
+            "date": "2026-10-20",
+            "court": "nysd",
+            "case": "2026-cv-09201",
+            "brand": "NASCAR 赛车",
+            "plaintiff": "National Association for Stock Car Auto Racing, LLC",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-09201/"
+          }
+        ]
+      },
+      {
+        "name": "Milwaukee Electric Tool Corporation",
+        "2025": [
+          {
+            "date": "2025-10-07",
+            "court": "ilnd",
+            "case": "2025-cv-12229",
+            "brand": "MILWAUKEE TOOL 美沃奇工具",
+            "plaintiff": "Milwaukee Electric Tool Corporation",
+            "firm": "HSP",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-12229/"
+          },
+          {
+            "date": "2025-09-09",
+            "court": "ilnd",
+            "case": "2025-cv-10822",
+            "brand": "MILWAUKEE TOOL 美沃奇工具",
+            "plaintiff": "Milwaukee Electric Tool Corporation",
+            "firm": "HSP",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-10822/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-08-14",
+            "court": "nysd",
+            "case": "2026-cv-06953",
+            "brand": "MILWAUKEE TOOL 美沃奇工具",
+            "plaintiff": "Milwaukee Electric Tool Corporation",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-06953/"
+          },
+          {
+            "date": "2026-04-21",
+            "court": "nysd",
+            "case": "2026-cv-03253",
+            "brand": "MILWAUKEE TOOL 美沃奇工具",
+            "plaintiff": "Milwaukee Electric Tool Corporation",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-03253/"
+          }
+        ]
+      },
+      {
+        "name": "TV Tokyo Corporation",
+        "2025": [
+          {
+            "date": "2025-10-03",
+            "court": "ilnd",
+            "case": "2025-cv-12117",
+            "brand": "NARUTO 火影忍者",
+            "plaintiff": "TV Tokyo Corporation",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-12117/"
+          },
+          {
+            "date": "2025-09-22",
+            "court": "ilnd",
+            "case": "2025-cv-11451",
+            "brand": "NARUTO 火影忍者",
+            "plaintiff": "TV Tokyo Corporation",
+            "firm": "Keith",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-11451/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-05-21",
+            "court": "nysd",
+            "case": "2026-cv-04292",
+            "brand": "BLEACH《死神》",
+            "plaintiff": "TV Tokyo Corporation",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-04292/"
+          },
+          {
+            "date": "2026-05-21",
+            "court": "nysd",
+            "case": "2026-cv-04290",
+            "brand": "Black Clover《黑色五叶草》",
+            "plaintiff": "TV Tokyo Corporation",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-04290/"
+          }
+        ]
+      },
+      {
+        "name": "Robert Bosch Gmbh and Robert Bosch LLC",
+        "2025": [
+          {
+            "date": "2025-06-16",
+            "court": "ilnd",
+            "case": "2025-cv-06646",
+            "brand": "BOSCH 博世",
+            "plaintiff": "Robert Bosch Gmbh and Robert Bosch LLC",
+            "firm": "HSP",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-06646/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-10-09",
+            "court": "nysd",
+            "case": "2026-cv-08930",
+            "brand": "BOSCH 博世",
+            "plaintiff": "Robert Bosch Gmbh and Robert Bosch LLC",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-08930/"
+          },
+          {
+            "date": "2026-05-20",
+            "court": "nysd",
+            "case": "2026-cv-04234",
+            "brand": "BOSCH 博世",
+            "plaintiff": "Robert Bosch Gmbh and Robert Bosch LLC",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-04234/"
+          }
+        ]
+      },
+      {
+        "name": "THOSE CHARACTERS FROM CLEVELAND",
+        "2025": [
+          {
+            "date": "2025-08-15",
+            "court": "ilnd",
+            "case": "2025-cv-09739",
+            "brand": "CARE BEARS 爱心熊",
+            "plaintiff": "THOSE CHARACTERS FROM CLEVELAND",
+            "firm": "HSP",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-09739/"
+          },
+          {
+            "date": "2025-04-22",
+            "court": "ilnd",
+            "case": "2025-cv-04372",
+            "brand": "CARE BEARS 爱心熊",
+            "plaintiff": "THOSE CHARACTERS FROM CLEVELAND",
+            "firm": "Aronberg Goldgehn",
+            "state": "IL",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2025-cv-04372/"
+          }
+        ],
+        "2026": [
+          {
+            "date": "2026-05-21",
+            "court": "nysd",
+            "case": "2026-cv-04285",
+            "brand": "CARE BEARS 爱心熊",
+            "plaintiff": "THOSE CHARACTERS FROM CLEVELAND",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-04285/"
+          },
+          {
+            "date": "2026-03-25",
+            "court": "nysd",
+            "case": "2026-cv-02445",
+            "brand": "CARE BEARS 爱心熊",
+            "plaintiff": "THOSE CHARACTERS FROM CLEVELAND",
+            "firm": "Whitewood",
+            "state": "NY",
+            "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/nysd-1-2026-cv-02445/"
+          }
+        ]
+      }
+    ],
+    "new_labels_top": [
+      [
+        "HMS Holdings, LLC",
+        3
+      ],
+      [
+        "Kyle Auga",
+        2
+      ],
+      [
+        "Pikkii USA Inc.",
+        2
+      ],
+      [
+        "Nippon Animation Co., Ltd.",
+        2
+      ],
+      [
+        "SPEEDY SIMULATOR GAMING, LLC et al",
+        1
+      ]
+    ]
+  }
+}
