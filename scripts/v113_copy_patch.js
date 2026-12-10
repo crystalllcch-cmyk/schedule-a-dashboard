@@ -33,12 +33,13 @@ function v113Apply(){
  const detail=get('themeDetail');const active=get('themeButtons')?.querySelector('.active')?.dataset.depth;
  const themeNames={'jurisdiction':'个人管辖权专题','service':'境外送达专题','joinder':'被告合并专题','tro-pi':'临时与初步禁令专题','assets':'资产与保证金专题','damages':'缺席赔偿与利润专题','judge-practice':'法官与程序专题'};
  if(detail&&themeNames[active]){let sources=detail.querySelector('details')?.outerHTML||'';v113Set(detail,'<div class="eyebrow">裁判规则与诉讼变化</div>'+v113Group(themeNames[active])+sources)}
- let stamp=get('releaseStamp');if(stamp){let strong=stamp.querySelector('strong');if(strong)strong.textContent='V1.13 分点分析修订版';let span=stamp.querySelector('span');if(span)span.textContent='2026年12月10日';if(!stamp.querySelector('[data-v113-history]'))stamp.insertAdjacentHTML('beforeend','<a data-v113-history href="/schedule-a-dashboard/versions/v1.12/">V1.12 历史版本 ↗</a>')}
+ let stamp=get('releaseStamp');if(stamp){let strong=stamp.querySelector('strong');if(strong)strong.textContent='V1.13 分点分析修订版';let span=stamp.querySelector('span');if(span)span.textContent='2026年12月10日';stamp.querySelectorAll('a').forEach(a=>a.remove())}
  const foot=document.querySelector('.footer>div');if(foot)foot.textContent='美国批量侵权诉讼趋势报告 · V1.13 分点分析修订版 · 截至2026年11月25日';
  let fn=get('v113-method');if(!fn){fn=document.createElement('div');fn.id='v113-method';document.querySelector('.footgrid')?.append(fn)}
  if(fn)v113Set(fn,'<b>统计与代理律所口径</b><br>年度历史图采用2022—2025全年及2026截至11月25日数据；两年同期比较均截至11月25日。代理律所沿用来源清单标注，未标注记录单列。Lisa Audit宾州26-00476、Bug Art宾州26-01275的标注与公开签署律师存在差异，已列入底稿待核。五品牌采用TFL截至2026年8月31日的独立样本。');
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement?.closest('script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});let n;
  while(n=walker.nextNode()){const val=n.nodeValue.replaceAll('代理机构','代理律所').replaceAll('企业','卖家');if(val!==n.nodeValue)n.nodeValue=val}
+ v113ChartLabels();
 }
 function v113Annual(){const ys=['2022','2023','2024','2025','2026'];const st=$('publicState')?.value||'all';const data=ys.map(y=>PR.filter(r=>r.date.startsWith(y)&&(st==='all'||r.state===st)&&(y!=='2026'||r.date.slice(5)<='11-25')).length);charts.history?.setOption({legend:{show:false},xAxis:{data:ys},series:[{type:'bar',data,barMaxWidth:65,itemStyle:{color:p=>p.dataIndex===4?'#FFD38A':'#73E7DF'},label:{show:true,position:'top',color:'#F5FAFF',formatter:p=>p.value.toLocaleString()+(p.dataIndex===4?'\n截至11月25日':'\n全年')}}]},{replaceMerge:['series']})};
 const v113OldInit=init;init=function(){v113OldInit();window.V16ReportConfig.name='V1.13 分点分析修订版';window.V16ReportConfig.day='2026年12月10日';document.title='美国批量侵权诉讼趋势报告｜V1.13 分点分析修订版';
