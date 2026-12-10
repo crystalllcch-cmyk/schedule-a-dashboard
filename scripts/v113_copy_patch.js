@@ -13,9 +13,11 @@ function v113Apply(){
  v113Set(get('history')?.parentElement.querySelector(':scope > .sub'),v113Group('年度数量图'));
  let hist=get('history')?.closest('.card');if(hist){let h=hist.querySelector('h3');if(h)h.textContent='2022—2026年案件收录规模';let sub=hist.querySelector('.head .sub');if(sub)sub.textContent='2022—2025全年；2026截至11月25日'}
  v113Set(get('quarters')?.parentElement.querySelector('.narrative'),v113Group('季度数量图'));
- v113Set(get('v19-quarter-analysis'),v113Group('季度数量图'));
+ const duplicateQuarter=get('v19-quarter-analysis');if(duplicateQuarter)duplicateQuarter.remove();
  v113Set(get('geo')?.closest('.grid').querySelector('.narrative'),v113Group('地域地图与年度地区对照'));
- v113Set(get('publicNote'),v113Group('季度数量图'));
+ const state=get('publicState')?.value||'all';
+ if(state==='all')v113Set(get('publicNote'),v113Group('季度数量图'));
+ else{const rows=pubRows(),a=same(rows,2025).length,b=same(rows,2026).length;v113Set(get('publicNote'),v113Block({lead:(stateLabel[state]||state)+'同期案件变化',points:['同期对照：2025年'+a.toLocaleString()+'件，2026年'+b.toLocaleString()+'件，净'+(b>=a?'增':'减')+Math.abs(b-a).toLocaleString()+'件。','地区观察：'+({PA:'宾州由零星立案转为持续开展的维权地区，代理律所业务扩展带动多个季度的案件增加。',NY:'纽约增长更多集中于特定季度，与Whitewood等代理律所集中启动项目的节奏相对应。',IL:'伊利诺伊州继续增长，成熟的代理网络和批量诉讼实践维持其中心地位。',FL:'佛州同期回落，与宾州、纽约的增长形成分化，体现原告项目和诉讼布局的调整。'}[state]||'该州的季度和月度分布展示当地项目的立案节奏，具体记录可通过图表查看。')]}))}
  v113Set(get('v16-firm-scope'),v113Group('代理律所分布'));
  v113Set(get('nos')?.closest('section').querySelector('.narrative.section'),'<p class="analysis-core"><strong>已识别权利类型的案件构成</strong></p><ul class="analysis-bullets"><li><b>分类展示：</b>按公开记录列示版权、商标和专利案件，未明确分类的记录单列。</li><li><b>观察用途：</b>用于了解现有清单的权利构成；素材审核措施见独立应诉参考板块。</li></ul>');
  if(get('v16-rights-denom'))get('v16-rights-denom').textContent='按公开记录识别权利类型；未明确分类的记录单列。分类口径见页脚。';
@@ -24,7 +26,7 @@ function v113Apply(){
  v113Set(get('brandCards')?.nextElementSibling,'');
  v113Set(get('view-geography')?.querySelector('.story'),v113Group('地域地图与年度地区对照'));
  v113Set(get('geoQuarterTitle')?.parentElement.querySelector('.sub'),v113Group('地区季度折线'));
- let heat=get('view-geography')?.querySelector('.card.panel.section:last-child');if(heat&&!heat.querySelector('canvas')&&!heat.querySelector('#geoHeat'))v113Set(heat,v113Group('地区热力图'));
+ let heat=get('heat');if(heat){let note=get('v113-heat-analysis');if(!note){note=document.createElement('div');note.id='v113-heat-analysis';note.className='narrative';heat.after(note)}v113Set(note,v113Group('地区热力图'))}
  const court=get('view-courts')?.querySelector('.story');v113Set(court,'<div class="eyebrow">法院审查变化</div>'+v113Group('法院审查总论'));
  const cs=get('courtThreeSummary');if(cs)cs.hidden=true;
  const g=get('growthInsight');if(g)v113Set(g,v113Group('地域地图与年度地区对照'));
@@ -41,6 +43,6 @@ function v113Apply(){
 function v113Annual(){const ys=['2022','2023','2024','2025','2026'];const st=$('publicState')?.value||'all';const data=ys.map(y=>PR.filter(r=>r.date.startsWith(y)&&(st==='all'||r.state===st)&&(y!=='2026'||r.date.slice(5)<='11-25')).length);charts.history?.setOption({legend:{show:false},xAxis:{data:ys},series:[{type:'bar',data,barMaxWidth:65,itemStyle:{color:p=>p.dataIndex===4?'#FFD38A':'#73E7DF'},label:{show:true,position:'top',color:'#F5FAFF',formatter:p=>p.value.toLocaleString()+(p.dataIndex===4?'\n截至11月25日':'\n全年')}}]},{replaceMerge:['series']})};
 const v113OldInit=init;init=function(){v113OldInit();window.V16ReportConfig.name='V1.13 分点分析修订版';window.V16ReportConfig.day='2026年12月10日';document.title='美国批量侵权诉讼趋势报告｜V1.13 分点分析修订版';
  const years=['2022','2023','2024','2025','2026'];const counts=[612,801,1319,2547,2969];
- const hc=charts.history;if(hc){hc.setOption({legend:{show:false},xAxis:{data:years},series:[{type:'bar',data:counts,barMaxWidth:65,itemStyle:{color:p=>p.dataIndex===4?'#FFD38A':'#73E7DF'},label:{show:true,position:'top',color:'#F5FAFF',formatter:p=>p.value.toLocaleString()+(p.dataIndex===4?'\n截至11月25日':'\n全年')}}]},{replaceMerge:['series']});hc.off('click');hc.on('click',p=>pubCases(p.name+'年案件收录',PR.filter(r=>r.date.startsWith(p.name)&&(p.name!=='2026'||r.date.slice(5)<='11-25'))))}
- v113Apply();document.addEventListener('click',()=>{setTimeout(v113Apply,0);setTimeout(v113Apply,220)});document.addEventListener('change',e=>setTimeout(()=>{if(e.target.id==='publicState')v113Annual();v113Apply()},0));setTimeout(v113Apply,300);window.V113Ready=true;
+ const hc=charts.history;if(hc){hc.setOption({legend:{show:false},xAxis:{data:years},series:[{type:'bar',data:counts,barMaxWidth:65,itemStyle:{color:p=>p.dataIndex===4?'#FFD38A':'#73E7DF'},label:{show:true,position:'top',color:'#F5FAFF',formatter:p=>p.value.toLocaleString()+(p.dataIndex===4?'\n截至11月25日':'\n全年')}}]},{replaceMerge:['series']});hc.off('click');hc.on('click',p=>{const state=$('publicState')?.value||'all';pubCases(p.name+'年案件收录',PR.filter(r=>r.date.startsWith(p.name)&&(state==='all'||r.state===state)&&(p.name!=='2026'||r.date.slice(5)<='11-25')))})}
+ v113Apply();window.addEventListener('beforeprint',v113Apply);document.addEventListener('click',()=>{setTimeout(v113Apply,0);setTimeout(v113Apply,220)});document.addEventListener('change',e=>setTimeout(()=>{if(e.target.id==='publicState')v113Annual();v113Apply()},0));setTimeout(v113Apply,300);window.V113Ready=true;
 };
