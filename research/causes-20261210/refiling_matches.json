@@ -1,0 +1,324 @@
+{
+  "cutoff": "2026-11-25",
+  "source_order": "https://docs.justia.com/cases/federal/district-courts/illinois/ilndce/1:2026cv10119/506460/30",
+  "groups": {
+    "Advance Magazine": {
+      "matched": 4,
+      "beyond_one": 3,
+      "rows": [
+        {
+          "date": "2026-09-28",
+          "court": "ilnd",
+          "case": "2026-cv-11858",
+          "brand": "VOGUE",
+          "plaintiff": "ADVANCE MAGAZINE PUBLISHERS INC.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-11858/"
+        },
+        {
+          "date": "2026-11-13",
+          "court": "ilnd",
+          "case": "2026-cv-14118",
+          "brand": "VOGUE",
+          "plaintiff": "ADVANCE MAGAZINE PUBLISHERS INC.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14118/"
+        },
+        {
+          "date": "2026-11-16",
+          "court": "ilnd",
+          "case": "2026-cv-14226",
+          "brand": "VOGUE",
+          "plaintiff": "ADVANCE MAGAZINE PUBLISHERS INC.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14226/"
+        },
+        {
+          "date": "2026-11-17",
+          "court": "ilnd",
+          "case": "2026-cv-14335",
+          "brand": "VOGUE",
+          "plaintiff": "ADVANCE MAGAZINE PUBLISHERS INC.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14335/"
+        }
+      ],
+      "missing": []
+    },
+    "ALO": {
+      "matched": 5,
+      "beyond_one": 4,
+      "rows": [
+        {
+          "date": "2026-08-21",
+          "court": "ilnd",
+          "case": "2026-cv-10119",
+          "brand": "ALO 服饰",
+          "plaintiff": "ALO, LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-10119/"
+        },
+        {
+          "date": "2026-11-11",
+          "court": "ilnd",
+          "case": "2026-cv-14027",
+          "brand": "ALO 服饰",
+          "plaintiff": "ALO, LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14027/"
+        },
+        {
+          "date": "2026-11-18",
+          "court": "ilnd",
+          "case": "2026-cv-14383",
+          "brand": "ALO 服饰",
+          "plaintiff": "ALO, LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14383/"
+        },
+        {
+          "date": "2026-11-19",
+          "court": "ilnd",
+          "case": "2026-cv-14427",
+          "brand": "ALO 服饰",
+          "plaintiff": "ALO, LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14427/"
+        },
+        {
+          "date": "2026-11-20",
+          "court": "ilnd",
+          "case": "2026-cv-14524",
+          "brand": "ALO 服饰",
+          "plaintiff": "ALO, LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14524/"
+        }
+      ],
+      "missing": []
+    },
+    "FCA": {
+      "matched": 6,
+      "beyond_one": 5,
+      "rows": [
+        {
+          "date": "2026-09-04",
+          "court": "ilnd",
+          "case": "2026-cv-10743",
+          "brand": "CHRYSLER 克莱斯勒",
+          "plaintiff": "FCA US LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-10743/"
+        },
+        {
+          "date": "2026-11-11",
+          "court": "ilnd",
+          "case": "2026-cv-14050",
+          "brand": "CHRYSLER 克莱斯勒",
+          "plaintiff": "FCA US LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14050/"
+        },
+        {
+          "date": "2026-11-17",
+          "court": "ilnd",
+          "case": "2026-cv-14281",
+          "brand": "CHRYSLER 克莱斯勒",
+          "plaintiff": "FCA US LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14281/"
+        },
+        {
+          "date": "2026-11-17",
+          "court": "ilnd",
+          "case": "2026-cv-14343",
+          "brand": "CHRYSLER 克莱斯勒",
+          "plaintiff": "FCA US LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14343/"
+        },
+        {
+          "date": "2026-11-19",
+          "court": "ilnd",
+          "case": "2026-cv-14428",
+          "brand": "CHRYSLER 克莱斯勒",
+          "plaintiff": "FCA US LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14428/"
+        },
+        {
+          "date": "2026-11-23",
+          "court": "ilnd",
+          "case": "2026-cv-14572",
+          "brand": "CHRYSLER 克莱斯勒",
+          "plaintiff": "FCA US LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14572/"
+        }
+      ],
+      "missing": [
+        {
+          "case": "2026-cv-14143",
+          "reason": "not in baseline"
+        }
+      ]
+    },
+    "General Motors": {
+      "matched": 4,
+      "beyond_one": 3,
+      "rows": [
+        {
+          "date": "2026-09-23",
+          "court": "ilnd",
+          "case": "2026-cv-11679",
+          "brand": "通用汽车（别克、雪弗兰、凯迪拉克、GMC等）",
+          "plaintiff": "General Motors LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-11679/"
+        },
+        {
+          "date": "2026-11-10",
+          "court": "ilnd",
+          "case": "2026-cv-13981",
+          "brand": "通用汽车（别克、雪弗兰、凯迪拉克、GMC等）",
+          "plaintiff": "General Motors LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-13981/"
+        },
+        {
+          "date": "2026-11-11",
+          "court": "ilnd",
+          "case": "2026-cv-14038",
+          "brand": "通用汽车（别克、雪弗兰、凯迪拉克、GMC等）",
+          "plaintiff": "General Motors LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14038/"
+        },
+        {
+          "date": "2026-11-13",
+          "court": "ilnd",
+          "case": "2026-cv-14132",
+          "brand": "通用汽车（别克、雪弗兰、凯迪拉克、GMC等）",
+          "plaintiff": "General Motors LLC",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14132/"
+        }
+      ],
+      "missing": []
+    },
+    "Nissan - first chain": {
+      "matched": 8,
+      "beyond_one": 7,
+      "rows": [
+        {
+          "date": "2026-07-14",
+          "court": "ilnd",
+          "case": "2026-cv-08275",
+          "brand": "NISSAN 日产",
+          "plaintiff": "Nissan North America, Inc.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-08275/"
+        },
+        {
+          "date": "2026-11-11",
+          "court": "ilnd",
+          "case": "2026-cv-14043",
+          "brand": "NISSAN 日产",
+          "plaintiff": "Nissan North America, Inc.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14043/"
+        },
+        {
+          "date": "2026-11-13",
+          "court": "ilnd",
+          "case": "2026-cv-14114",
+          "brand": "NISSAN 日产",
+          "plaintiff": "Nissan North America, Inc.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14114/"
+        },
+        {
+          "date": "2026-11-16",
+          "court": "ilnd",
+          "case": "2026-cv-14250",
+          "brand": "NISSAN 日产",
+          "plaintiff": "Nissan North America, Inc.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14250/"
+        },
+        {
+          "date": "2026-11-18",
+          "court": "ilnd",
+          "case": "2026-cv-14355",
+          "brand": "NISSAN 日产",
+          "plaintiff": "Nissan North America, Inc.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14355/"
+        },
+        {
+          "date": "2026-11-19",
+          "court": "ilnd",
+          "case": "2026-cv-14417",
+          "brand": "NISSAN 日产",
+          "plaintiff": "Nissan North America, Inc.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14417/"
+        },
+        {
+          "date": "2026-11-20",
+          "court": "ilnd",
+          "case": "2026-cv-14518",
+          "brand": "NISSAN 日产",
+          "plaintiff": "Nissan North America, Inc.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14518/"
+        },
+        {
+          "date": "2026-11-24",
+          "court": "ilnd",
+          "case": "2026-cv-14681",
+          "brand": "NISSAN 日产",
+          "plaintiff": "Nissan North America, Inc.",
+          "firm": "GBC",
+          "state": "IL",
+          "source_url": "https://www.maijiaxingqiu.com/tro-case-lists/ilnd-1-2026-cv-14681/"
+        }
+      ],
+      "missing": [
+        {
+          "case": "2026-cv-14816",
+          "reason": "outside cutoff"
+        }
+      ]
+    }
+  },
+  "method": "Five chains traced in the Dec4 opinion. Match original baseline by court+case. Count captured chain records beyond one per chain; not an estimate of national excess filings; no adjustment of published case totals.",
+  "matched_total": 27,
+  "beyond_one_total": 22
+}
