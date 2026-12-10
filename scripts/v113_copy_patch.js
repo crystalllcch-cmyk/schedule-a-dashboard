@@ -25,7 +25,7 @@ function v113Apply(){
  get('brandCards')?.querySelectorAll('.card').forEach((n,i)=>{const c=V113_COPY['五品牌卡片'][i];let heading=n.querySelector('h3')?.outerHTML||'';v113Set(n,heading+v113Block(c))});
  v113Set(get('brandCards')?.nextElementSibling,'');
  v113Set(get('view-geography')?.querySelector('.story'),v113Group('地域地图与年度地区对照'));
- v113Set(get('geoQuarterTitle')?.parentElement.querySelector('.sub'),v113Group('地区季度折线'));
+ if(filters.district==='all')v113Set(get('geoQuarterTitle')?.parentElement.querySelector('.sub'),v113Group('地区季度折线'));
  let heat=get('heat');if(heat){let note=get('v113-heat-analysis');if(!note){note=document.createElement('div');note.id='v113-heat-analysis';note.className='narrative';heat.after(note)}v113Set(note,v113Group('地区热力图'))}
  const court=get('view-courts')?.querySelector('.story');v113Set(court,'<div class="eyebrow">法院审查变化</div>'+v113Group('法院审查总论'));
  const cs=get('courtThreeSummary');if(cs)cs.hidden=true;
