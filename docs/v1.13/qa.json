@@ -1,0 +1,18 @@
+{
+  "version": "1.13",
+  "date": "2026-12-10",
+  "runtime": "jsdom with ECharts and native canvas",
+  "runtimeErrors": [],
+  "courtThemes": 7,
+  "caseArchives": 31,
+  "embeddedDatasetsUnchanged": 7,
+  "annualData": [
+    612,
+    801,
+    1319,
+    2547,
+    2969
+  ],
+  "annualScope": "2022–2025 full year; 2026 through November 25",
+  "note": "Existing interactive charts retained; desktop browser visual inspection follows deployment."
+}
